@@ -1,0 +1,1282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09070a" />
+  <meta name="description" content="Rasmalai's Little Universe — a cinematic love story made by Baby Poh." />
+  <title>Rasmalai's Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" /></noscript>
+  <style>
+:root{--ink:#09070a;--ink-2:#120c12;--wine:#3a0d1c;--wine-2:#68152b;--gold:#d8b47a;--ivory:#f8f0e6;--blush:#e9aab8;--lav:#a99bc7;--muted:#ad9da3;--line:rgba(248,240,230,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--script:'Parisienne',cursive;--ease:cubic-bezier(.22,.8,.24,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--sans);overflow-x:hidden}body.light-theme{--ink:#f8f0e6;--ink-2:#fffaf5;--ivory:#24131a;--muted:#6d5960;--line:rgba(36,19,26,.14);--wine:#f2d8dd;--wine-2:#b75d72}button,a{font:inherit;color:inherit}button{cursor:pointer;border:0}a{text-decoration:none}::selection{background:var(--gold);color:var(--ink)}
+.page-loader{position:fixed;inset:0;background:var(--ink);z-index:1000;display:grid;place-items:center;align-content:center;gap:18px;transition:opacity .7s ease,visibility .7s}.page-loader.hidden{opacity:0;visibility:hidden}.page-loader p{font:16px var(--serif);letter-spacing:.08em;color:var(--muted)}.loader-orbit{width:54px;height:54px;border:1px solid var(--line);border-top-color:var(--gold);border-radius:50%;animation:spin 1.4s linear infinite;position:relative}.loader-orbit:after{content:'♥';position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);font-size:12px}@keyframes spin{to{transform:rotate(360deg)}}
+.opening{min-height:100svh;background:radial-gradient(ellipse at 50% 48%,rgba(104,21,43,.35),transparent 42%),linear-gradient(145deg,#10070c 0%,#09070a 60%);display:grid;place-items:center;position:relative;overflow:hidden}.opening:before,.universe:before{content:'';position:absolute;inset:0;opacity:.16;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}.opening__content{text-align:center;position:relative;z-index:2;padding:28px}.eyebrow{text-transform:uppercase;font-size:10px;letter-spacing:.25em;color:var(--gold);font-weight:600}.eyebrow span{color:var(--blush)}.opening__line{max-width:460px;margin:56px auto 16px;font:clamp(21px,3vw,32px)/1.15 var(--serif);color:var(--ivory)}.opening__name{font:clamp(92px,18vw,210px)/.75 var(--serif);font-weight:500;text-transform:uppercase;letter-spacing:.03em;margin:0;background:linear-gradient(130deg,var(--ivory),var(--gold),var(--blush));-webkit-background-clip:text;background-clip:text;color:transparent}.serif-dot{font-family:var(--serif);color:var(--blush)}.signature{font:28px var(--script);color:var(--blush);margin:42px 0}.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:15px 22px;border-radius:100px;border:1px solid transparent;transition:transform .25s var(--ease),box-shadow .25s,background .25s}.button:hover{transform:translateY(-3px)}.button:focus-visible,.icon-button:focus-visible,.text-button:focus-visible,.filter-button:focus-visible,.modal-close:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.button--gold{background:var(--gold);color:var(--ink);font-weight:700;box-shadow:0 0 30px rgba(216,180,122,.22)}.button--gold:hover{box-shadow:0 0 50px rgba(216,180,122,.38)}.button--light{background:var(--ivory);color:var(--ink);font-weight:600}.button--outline{border-color:var(--gold);color:var(--gold);background:transparent}.button--small{padding:11px 15px;font-size:11px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22)}.button span,.text-button span{color:var(--gold);font-size:1.2em}.opening__footer{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;color:var(--muted);font-size:10px;letter-spacing:.2em}.opening__footer i{width:46px;height:1px;background:var(--line)}.opening__stars,.universe__sky{position:absolute;inset:0}.star-dot{position:absolute;width:3px;height:3px;background:var(--ivory);border-radius:50%;box-shadow:0 0 12px 2px rgba(255,240,214,.8);animation:twinkle 3s ease-in-out infinite alternate}.star-dot.clickable{width:10px;height:10px;padding:0;background:var(--gold);cursor:pointer;box-shadow:0 0 16px 4px rgba(216,180,122,.45);animation:twinkle 1.8s ease-in-out infinite alternate}.star-dot.discovered{background:var(--blush);box-shadow:0 0 20px 5px rgba(233,170,184,.5)}@keyframes twinkle{to{opacity:.25;transform:scale(.65)}}
+.fade-up{animation:fadeUp 1s var(--ease) both}.delay-1{animation-delay:.15s}.delay-2{animation-delay:.3s}.delay-3{animation-delay:.45s}.delay-4{animation-delay:.6s}@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.site-shell{opacity:0;visibility:hidden;transition:opacity .8s}.site-shell.visible{opacity:1;visibility:visible}.site-header{height:78px;position:fixed;z-index:40;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:linear-gradient(var(--ink),transparent);transition:background .3s}.site-header.scrolled{background:rgba(9,7,10,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font:15px/1 var(--serif);letter-spacing:.04em}.brand em{font:14px var(--script);color:var(--blush)}.brand__mark{display:grid;place-items:center;width:31px;height:31px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-size:13px}.desktop-nav{display:flex;gap:31px;margin-left:auto;margin-right:40px}.desktop-nav a{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);transition:color .2s}.desktop-nav a:hover{color:var(--gold)}.header-actions{display:flex;gap:8px}.icon-button,.menu-toggle{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gold);font-size:16px}.menu-toggle{display:none}.mobile-nav{display:none}
+.section-pad{padding:150px 8vw;position:relative}.hero{min-height:100svh;padding-top:180px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:4vw;overflow:hidden;background:radial-gradient(circle at 70% 55%,rgba(104,21,43,.3),transparent 38%),var(--ink)}.hero__copy{max-width:720px;position:relative;z-index:2}.hero h2,.section-heading h2{font:clamp(62px,8vw,124px)/.82 var(--serif);font-weight:500;letter-spacing:-.04em;margin:25px 0 32px}.hero h2 em,.section-heading h2 em,.proposal h2 em{color:var(--blush);font-style:italic}.hero__intro{font:21px/1.4 var(--serif);color:var(--muted);max-width:390px}.hero__actions{display:flex;align-items:center;gap:28px;margin-top:38px}.text-button{background:none;color:var(--ivory);padding:8px 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.hero__portrait{justify-self:center;position:relative}.portrait-card{width:min(27vw,355px);min-width:245px;padding:12px;background:rgba(255,255,255,.06);border:1px solid var(--line);transform:rotate(4deg);box-shadow:0 30px 90px rgba(0,0,0,.4)}.portrait-art{aspect-ratio:.76;background:radial-gradient(circle at 50% 20%,rgba(233,170,184,.75),transparent 24%),linear-gradient(145deg,#2a0b17,#754047 54%,#150b13);display:grid;place-items:end center;padding:24px;position:relative;overflow:hidden}.portrait-art:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.2),transparent 42%);transform:translateX(-100%);animation:shine 7s infinite}.portrait-sun{position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#e9aab8,rgba(216,180,122,.3) 45%,transparent 68%);top:-60px;right:-30px}.portrait-flower{position:absolute;color:var(--gold);font-size:48px;opacity:.8}.flower-one{left:28px;bottom:92px}.flower-two{right:20px;bottom:38px;font-size:25px;color:var(--blush)}.portrait-caption{text-align:center;z-index:1;font:18px/1.05 var(--script);color:var(--ivory);opacity:.8}.portrait-card__footer{display:flex;justify-content:space-between;align-items:center;padding:12px 3px 2px;color:var(--muted);font-size:9px;letter-spacing:.09em;text-transform:uppercase}.portrait-card__footer b{color:var(--gold);font:15px var(--serif)}.hero__scribble{position:absolute;font:31px/1 var(--script);color:var(--gold);transform:rotate(-10deg);right:-65px;bottom:-36px}.hero__scribble span{color:var(--blush)}.scroll-cue{position:absolute;bottom:34px;left:8vw;display:flex;align-items:center;gap:16px;color:var(--muted);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.scroll-cue i{height:40px;width:1px;background:var(--gold);display:block;animation:scrollline 2s infinite}@keyframes scrollline{0%,100%{transform:scaleY(.4);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}@keyframes shine{0%,60%{transform:translateX(-100%)}100%{transform:translateX(180%)}}
+.intro-strip{padding:36px 8vw;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font:19px var(--serif)}.intro-strip em{color:var(--blush)}.intro-strip span{color:var(--gold);font-size:22px}
+.section-heading{max-width:820px}.section-heading h2{font-size:clamp(58px,7vw,104px);margin-top:20px}.section-heading__copy{font:18px/1.45 var(--serif);color:var(--muted);max-width:410px}.section-heading--split{display:flex;justify-content:space-between;align-items:end;gap:30px;max-width:none}.story{background:linear-gradient(180deg,var(--ink),var(--ink-2))}.story__grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:9vw;margin-top:100px}.story__counter{padding-top:35px}.counter-label{display:block;color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.2em}.story__counter strong{font:clamp(82px,10vw,160px)/.9 var(--serif);font-weight:400;color:var(--gold);display:block;margin:22px 0 8px}.story__counter strong small{font:25px var(--serif);color:var(--muted)}.counter-sub{display:flex;gap:15px;color:var(--muted);font-size:11px;letter-spacing:.12em}.date-stamp{border-top:1px solid var(--line);margin-top:60px;padding-top:18px;color:var(--muted);font-size:10px;letter-spacing:.15em;text-transform:uppercase}.date-stamp b{color:var(--ivory);font-weight:500}.timeline{border-left:1px solid var(--line);padding-left:36px}.timeline-item{position:relative;padding:0 0 56px}.timeline-item:before{content:'';position:absolute;left:-42px;top:7px;width:11px;height:11px;border:1px solid var(--gold);border-radius:50%;background:var(--ink)}.timeline-item:first-child:before{background:var(--gold);box-shadow:0 0 0 6px rgba(216,180,122,.12)}.timeline-item__top{display:flex;justify-content:space-between;align-items:center;gap:20px}.timeline-item h3{margin:0;font:clamp(28px,3vw,42px) var(--serif);font-weight:500}.timeline-item .index{font-size:11px;color:var(--gold);letter-spacing:.18em}.timeline-item .date{color:var(--blush);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.timeline-item p{max-width:440px;color:var(--muted);font:17px/1.4 var(--serif);margin:14px 0 0}.anniversary-card{margin-top:20px;background:linear-gradient(110deg,var(--wine),transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 42px;display:flex;justify-content:space-between;align-items:center}.anniversary-card h3{font:clamp(28px,4vw,48px) var(--serif);margin:8px 0 0}.anniversary-count{display:flex;align-items:center;gap:15px}.anniversary-count strong{font:86px var(--serif);font-weight:400;color:var(--gold);line-height:.7}.anniversary-count span{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.memories{background:var(--ink-2)}.gallery-toolbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:46px 0 18px;margin-bottom:30px}.gallery-filter{display:flex;gap:20px}.filter-button{background:none;color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.15em;padding:0 0 13px;border-bottom:1px solid transparent}.filter-button.active{color:var(--gold);border-color:var(--gold)}.gallery{columns:4 210px;column-gap:18px}.memory-card{break-inside:avoid;margin-bottom:18px;position:relative;cursor:pointer;padding:10px;background:rgba(255,255,255,.04);border:1px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s}.memory-card:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 18px 50px rgba(0,0,0,.35)}.memory-art{aspect-ratio:var(--ratio,1);position:relative;overflow:hidden;display:grid;place-items:end start;padding:17px;background:var(--art);min-height:160px}.memory-art:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(0,0,0,.72));}.memory-art:before{content:'✦';position:absolute;top:17px;right:17px;font-size:18px;color:var(--gold);z-index:1;opacity:.85}.memory-card:nth-child(3n) .memory-art{--ratio:1.25}.memory-card:nth-child(4n) .memory-art{--ratio:.8}.memory-card__meta{position:relative;z-index:2}.memory-card__meta strong{display:block;font:25px var(--serif);font-weight:400}.memory-card__meta span{font-size:9px;color:var(--blush);letter-spacing:.14em;text-transform:uppercase}.memory-caption{padding:11px 2px 1px;display:flex;justify-content:space-between;color:var(--muted);font-size:10px}.memory-caption span:last-child{color:var(--gold)}
+.letters{background:linear-gradient(160deg,var(--ink-2),var(--wine))}.letters-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:70px}.envelope{min-height:300px;padding:22px 16px;background:linear-gradient(145deg,rgba(233,170,184,.14),rgba(255,255,255,.03));border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;transition:transform .3s var(--ease),background .3s}.envelope:hover{transform:translateY(-10px) rotate(1deg);background:rgba(216,180,122,.1)}.envelope__number{align-self:flex-start;font-size:10px;color:var(--gold);letter-spacing:.15em}.envelope__seal{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:27px;background:radial-gradient(circle at 30% 25%,#af5267,#4d1022);border:5px double rgba(216,180,122,.58);box-shadow:0 7px 22px rgba(0,0,0,.3);transition:transform .4s}.envelope:hover .envelope__seal{transform:scale(1.1) rotate(10deg)}.envelope h3{font:26px/1 var(--serif);font-weight:500;margin:12px 0}.envelope p{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;line-height:1.4}
+.universe{min-height:760px;overflow:hidden;background:radial-gradient(ellipse at 55% 50%,#281536 0%,#0c0917 50%,#09070a 100%)}.universe__copy{position:relative;z-index:3;max-width:500px}.universe h2{font:clamp(70px,9vw,130px)/.78 var(--serif);font-weight:500;margin:25px 0}.universe h2 em{color:var(--lav)}.universe__copy>p:not(.eyebrow){color:var(--muted);font:19px var(--serif)}.moon{position:absolute;z-index:2;right:16%;top:18%;width:290px;height:290px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff3dc,#dfbfa3 28%,#a77488 66%,#482f52);box-shadow:0 0 90px 18px rgba(226,188,198,.24),inset -25px -12px 40px rgba(35,12,37,.4);cursor:pointer;transition:transform .5s}.moon:hover{transform:scale(1.04)}.moon span{position:absolute;width:38px;height:16px;border-radius:50%;background:rgba(98,54,71,.2);top:77px;left:92px;transform:rotate(25deg)}.constellation{position:absolute;inset:0;z-index:1;pointer-events:none}.constellation:after{content:'♥';position:absolute;right:18%;top:60%;font-size:90px;color:transparent;text-shadow:0 0 22px var(--blush);opacity:0;transition:opacity 1s;color:rgba(233,170,184,.14)}.constellation.active:after{opacity:1}.universe-progress{margin-top:34px;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.16em}.universe-progress span{color:var(--gold);font-size:16px}
+.games{background:var(--ink)}.games-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}.game-card{min-height:380px;padding:28px 25px;display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);position:relative;overflow:hidden;background:linear-gradient(150deg,rgba(255,255,255,.06),transparent)}.game-card:after{content:'';position:absolute;width:190px;height:190px;border-radius:50%;right:-80px;bottom:-80px;background:var(--card-glow);filter:blur(5px);opacity:.55}.game-card--quiz{--card-glow:#8d3d69}.game-card--catch{--card-glow:#b58045}.game-card--secret{--card-glow:#583e93}.game-card--notes{--card-glow:#7a2e46}.game-number{font-size:10px;letter-spacing:.2em;color:var(--gold)}.game-icon{font:52px var(--serif);color:var(--blush);margin:44px 0 18px}.game-card h3{font:38px/.84 var(--serif);font-weight:500;margin:0;position:relative;z-index:1}.game-card p{font:14px/1.45 var(--serif);color:var(--muted);margin-top:auto;max-width:190px;position:relative;z-index:1}.game-card .button{position:relative;z-index:1}
+.proposal{min-height:820px;display:grid;place-items:center;text-align:center;overflow:hidden;background:radial-gradient(circle at 50% 48%,rgba(104,21,43,.6),transparent 24%),var(--ink-2)}.proposal__glow{position:absolute;width:500px;height:500px;border:1px solid rgba(216,180,122,.12);border-radius:50%;box-shadow:0 0 0 80px rgba(216,180,122,.025),0 0 0 160px rgba(216,180,122,.018)}.proposal__content{position:relative;z-index:2}.proposal h2{font:clamp(68px,9vw,138px)/.77 var(--serif);font-weight:500;margin:30px 0 48px}.proposal-heart{width:95px;height:95px;border-radius:50%;border:1px solid var(--gold);background:rgba(216,180,122,.08);color:var(--blush);font-size:44px;box-shadow:0 0 0 12px rgba(216,180,122,.06),0 0 70px rgba(216,180,122,.25);animation:heartbeat 2s ease-in-out infinite}.proposal-heart:hover{animation:none;transform:scale(1.08)}@keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.08)}28%{transform:scale(1)}42%{transform:scale(1.08)}}.proposal-question{max-width:620px;display:none;margin-top:35px}.proposal-question.show{display:block;animation:fadeUp .8s var(--ease)}.proposal-question p{font:32px/1.1 var(--serif);margin:0 0 25px}.proposal-question>div{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.site-footer{padding:60px 8vw 40px;display:flex;align-items:end;justify-content:space-between;border-top:1px solid var(--line);background:var(--ink)}.site-footer>div{display:flex;gap:15px;align-items:flex-start}.site-footer p{margin:0;font:22px/1.1 var(--serif)}.footer-signature{text-align:center;color:var(--muted);font-size:18px!important}.footer-signature em{font:31px var(--script);color:var(--blush)}.footer-signature small{font:10px var(--sans);text-transform:uppercase;letter-spacing:.15em}.back-top{background:none;color:var(--gold);font-size:12px;display:flex;gap:8px;align-items:center}.back-top span{color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:.12em}
+.modal,.secret-panel{position:fixed;inset:0;z-index:80;display:none;place-items:center;padding:25px}.modal.open,.secret-panel.open{display:grid}.modal__backdrop{position:absolute;inset:0;background:rgba(4,2,6,.86);backdrop-filter:blur(14px)}.lightbox-content,.letter-modal-content,.game-modal-content{position:relative;z-index:2;max-width:790px;width:100%;max-height:92svh}.modal-close{position:absolute;top:-45px;right:0;background:none;color:var(--ivory);font-size:30px;line-height:1}.lightbox-art{height:min(68vh,600px);background:var(--art);position:relative;box-shadow:0 20px 70px rgba(0,0,0,.5)}.lightbox-art:after{content:'replace with your photograph';position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.65);font:26px var(--script)}.lightbox-meta{padding-top:15px}.lightbox-meta span{font-size:9px;color:var(--gold);letter-spacing:.17em;text-transform:uppercase}.lightbox-meta h3{font:38px var(--serif);margin:6px 0}.lightbox-meta p{color:var(--muted);margin:0}.lightbox-nav{position:absolute;top:45%;background:none;color:var(--gold);font-size:30px}.lightbox-nav.prev{left:-55px}.lightbox-nav.next{right:-55px}.letter-modal-content{max-width:650px;text-align:center}.letter-modal-content>.eyebrow{display:block;margin-bottom:20px}.letter-paper{background:#f5eadd;color:#39242a;padding:80px clamp(30px,8vw,110px);box-shadow:12px 18px 60px rgba(0,0,0,.4);transform:rotate(-1deg);position:relative}.letter-paper:before{content:'';position:absolute;inset:19px;border:1px solid rgba(57,36,42,.2);pointer-events:none}.letter-paper p{font:clamp(24px,3.2vw,38px)/1.18 var(--script);text-align:left;margin:0 0 32px}.letter-paper span{display:block;text-align:right;font:24px var(--script)}.letter-paper span em{color:#914358}.game-modal-content{background:var(--ink-2);border:1px solid var(--line);padding:40px;min-height:340px}.game-modal-content h2{font:52px var(--serif);margin:0 0 20px}.quiz-progress{color:var(--gold);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.quiz-question{font:34px var(--serif);margin:22px 0}.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quiz-option{padding:14px;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ivory);transition:.2s}.quiz-option:hover{border-color:var(--gold);background:rgba(216,180,122,.1)}.game-result{text-align:center}.game-result strong{display:block;font:100px var(--serif);color:var(--gold)}.catch-stage{height:260px;background:radial-gradient(circle at 50% 0,#541b3c,transparent 55%),#120d18;position:relative;overflow:hidden;border:1px solid var(--line);margin:18px 0}.catch-heart{position:absolute;color:var(--blush);font-size:24px;cursor:pointer}.catch-score{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.secret-riddle{font:27px var(--serif);color:var(--blush);margin:30px 0}.secret-input{width:100%;padding:14px;background:transparent;border:1px solid var(--line);color:var(--ivory);outline:none}.notes-scene{height:250px;position:relative;background:radial-gradient(circle at 50% 50%,rgba(233,170,184,.15),transparent 35%),#1a0d18;border:1px solid var(--line);overflow:hidden}.hidden-note{position:absolute;color:var(--gold);font-size:20px;cursor:pointer;transition:.3s}.hidden-note.found{color:var(--blush);transform:scale(1.4);opacity:.3;pointer-events:none}.secret-panel{z-index:90;background:radial-gradient(circle,rgba(104,21,43,.92),rgba(9,7,10,.98));text-align:center}.secret-panel__inner{position:relative;max-width:620px;padding:70px 30px;border:1px solid var(--line)}.secret-panel h2{font:70px var(--serif);margin:25px 0 15px}.secret-panel p:not(.eyebrow){font:23px/1.35 var(--serif);color:var(--muted)}.secret-spark{font-size:30px;color:var(--gold);letter-spacing:15px;margin-top:40px}.toast{position:fixed;z-index:110;bottom:28px;left:50%;transform:translate(-50%,20px);padding:13px 18px;background:var(--ivory);color:var(--ink);font-size:12px;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 40px rgba(0,0,0,.3)}.toast.show{opacity:1;transform:translate(-50%,0)}.cursor-glow{position:fixed;z-index:3;width:250px;height:250px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(233,170,184,.06),transparent 65%);transform:translate(-50%,-50%)}.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.desktop-nav{display:none}.menu-toggle{display:grid}.mobile-nav{position:fixed;z-index:39;top:78px;left:0;right:0;padding:25px 8vw;background:rgba(9,7,10,.96);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:20px;transform:translateY(-130%);transition:transform .4s var(--ease)}.mobile-nav.open{transform:none}.mobile-nav a{text-transform:uppercase;font-size:11px;letter-spacing:.15em}.hero{grid-template-columns:1fr;padding-top:160px;min-height:auto;padding-bottom:150px}.hero__portrait{margin-top:80px}.portrait-card{width:min(70vw,330px)}.scroll-cue{left:auto;right:8vw}.section-pad{padding:110px 7vw}.story__grid{grid-template-columns:1fr;gap:60px}.letters-grid{grid-template-columns:repeat(3,1fr)}.games-grid{grid-template-columns:repeat(2,1fr)}.moon{width:220px;height:220px;right:6%;top:24%}.universe__copy{padding-top:90px}.section-heading--split{display:block}.section-heading--split .section-heading__copy{margin-top:30px}.gallery{columns:3 170px}}
+@media(max-width:600px){.site-header{padding:0 5vw}.brand{font-size:13px}.brand em{font-size:12px}.section-pad{padding:95px 6vw}.hero h2{font-size:64px}.hero__intro{font-size:18px}.hero__actions{align-items:flex-start;flex-direction:column;gap:18px}.hero__scribble{right:-20px}.intro-strip{padding:28px 6vw;gap:18px;font-size:16px}.intro-strip p:last-child{display:none}.section-heading h2{font-size:58px}.story__counter strong{font-size:100px}.anniversary-card{padding:25px 20px;display:block}.anniversary-count{margin-top:32px}.anniversary-count strong{font-size:72px}.gallery{columns:2 130px;column-gap:10px}.memory-card{padding:7px;margin-bottom:10px}.memory-art{min-height:140px;padding:11px}.memory-card__meta strong{font-size:19px}.letters-grid{grid-template-columns:1fr 1fr;gap:10px}.envelope{min-height:245px;padding:14px 10px}.envelope__seal{width:58px;height:58px;font-size:22px}.envelope h3{font-size:23px}.games-grid{grid-template-columns:1fr}.game-card{min-height:300px}.universe{min-height:700px}.moon{width:170px;height:170px;right:-18px;top:43%}.proposal{min-height:700px}.proposal h2{font-size:65px}.proposal-question p{font-size:26px}.site-footer{padding:45px 6vw;display:grid;gap:35px}.footer-signature{text-align:left}.back-top{justify-self:start}.modal{padding:15px}.lightbox-art{height:58vh}.lightbox-nav{top:auto;bottom:70px}.lightbox-nav.prev{left:10px}.lightbox-nav.next{right:10px}.game-modal-content{padding:30px 20px}.quiz-options{grid-template-columns:1fr}.quiz-question{font-size:28px}.secret-panel h2{font-size:54px}.cursor-glow{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.cursor-glow{display:none}}
+
+/* Responsive refinement + text choreography */
+.hero h2,.section-heading h2,.proposal h2{text-wrap:balance}.reveal.visible .eyebrow{animation:eyebrowIn .75s var(--ease) both}.reveal.visible h2{animation:headlineIn 1.05s var(--ease) .08s both}.reveal.visible .section-heading__copy,.reveal.visible .hero__intro{animation:copyIn .85s var(--ease) .28s both}.reveal.visible .hero__actions{animation:copyIn .85s var(--ease) .42s both}.section-heading h2 em,.hero h2 em,.proposal h2 em{display:inline-block;animation:softGlow 3.4s ease-in-out 1.2s infinite alternate}@keyframes eyebrowIn{from{opacity:0;letter-spacing:.45em;transform:translateY(8px)}to{opacity:1;letter-spacing:.25em;transform:none}}@keyframes headlineIn{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(22px)}to{opacity:1;clip-path:inset(0 0 0 0);transform:none}}@keyframes copyIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes softGlow{from{text-shadow:0 0 0 rgba(233,170,184,0)}to{text-shadow:0 0 22px rgba(233,170,184,.22)}}
+@media(max-width:900px){.section-pad{padding-inline:clamp(24px,7vw,56px)}.hero{padding-top:148px}.hero__copy,.section-heading,.universe__copy{max-width:100%}.hero__portrait{margin-inline:auto}.story__grid{margin-top:68px}.timeline-item__top{align-items:flex-start}.gallery-toolbar{gap:20px;flex-wrap:wrap}.gallery-filter{flex-wrap:wrap}.game-card h3{font-size:34px}.proposal__glow{width:380px;height:380px}.lightbox-content,.letter-modal-content,.game-modal-content{max-height:calc(100svh - 32px)}}
+@media(max-width:600px){body{min-width:0}.site-header{height:68px;padding-inline:18px}.site-header.scrolled{background:rgba(9,7,10,.9)}.brand{gap:8px;font-size:12px;line-height:.95}.brand__mark{width:28px;height:28px}.header-actions{gap:5px}.icon-button,.menu-toggle{width:32px;height:32px;font-size:14px}.mobile-nav{top:68px;padding:22px 24px;gap:17px}.mobile-nav a{padding:4px 0}.section-pad{padding-block:82px}.opening__content{padding:22px 18px;width:100%}.opening__line{font-size:clamp(20px,6vw,27px);margin:38px auto 18px;max-width:330px}.opening__name{font-size:clamp(62px,21vw,112px);letter-spacing:0;line-height:.82}.signature{font-size:24px;margin:30px 0}.opening__footer{bottom:23px}.opening__footer i{width:28px}.hero{padding-top:132px;padding-bottom:106px;gap:46px}.hero h2{font-size:clamp(52px,15vw,68px);line-height:.86;margin:20px 0 26px}.hero__intro{font-size:18px;max-width:300px}.hero__actions{margin-top:28px;width:100%}.hero__actions .button{width:min(100%,300px)}.hero__portrait{margin-top:12px;max-width:100%}.portrait-card{width:min(72vw,300px);min-width:0;padding:9px}.portrait-art{padding:18px}.portrait-caption{font-size:16px}.hero__scribble{right:-8px;bottom:-28px;font-size:23px}.scroll-cue{display:none}.intro-strip{padding-block:24px;font-size:15px}.intro-strip span{font-size:18px}.section-heading h2{font-size:clamp(49px,14vw,62px);line-height:.86;margin:18px 0 24px}.section-heading__copy{font-size:17px;max-width:330px}.story__grid{margin-top:54px;gap:48px}.story__counter{padding-top:0}.story__counter strong{font-size:clamp(78px,25vw,110px);margin-block:18px 10px}.story__counter strong small{font-size:21px}.counter-sub{flex-wrap:wrap;gap:6px 12px;font-size:10px}.date-stamp{margin-top:34px}.timeline{padding-left:23px}.timeline-item{padding-bottom:38px}.timeline-item:before{left:-29px;width:9px;height:9px}.timeline-item__top{display:grid;grid-template-columns:auto 1fr;gap:8px 14px}.timeline-item .date{grid-column:2}.timeline-item h3{font-size:31px;line-height:.95;margin-top:12px}.timeline-item p{font-size:16px;margin-top:11px}.anniversary-card{margin-top:4px}.anniversary-card h3{font-size:31px;line-height:.95}.anniversary-count strong{font-size:67px}.gallery-toolbar{padding-top:30px;margin-bottom:22px;align-items:flex-start}.gallery-toolbar .text-button{width:100%;text-align:left}.gallery{columns:2;column-gap:9px}.memory-card{padding:6px}.memory-art{min-height:126px}.memory-card__meta strong{font-size:18px;line-height:.95}.memory-card__meta span{font-size:8px}.memory-caption{font-size:9px;line-height:1.2}.letters-grid{margin-top:48px}.envelope{min-height:232px}.envelope h3{font-size:21px}.envelope p{font-size:8px}.universe{min-height:670px;padding-bottom:84px}.universe__copy{padding-top:32px}.universe h2{font-size:clamp(62px,18vw,84px);line-height:.8}.universe__copy>p:not(.eyebrow){font-size:17px;max-width:250px}.moon{width:152px;height:152px;top:48%;right:-30px}.moon span{top:42px;left:50px}.universe-progress{margin-top:24px}.games-grid{margin-top:48px;gap:10px}.game-card{min-height:274px;padding:22px 20px}.game-icon{margin:30px 0 15px;font-size:45px}.game-card h3{font-size:31px}.game-card p{font-size:14px}.proposal{min-height:690px;padding-inline:18px}.proposal h2{font-size:clamp(55px,16vw,75px);line-height:.82;margin-block:25px 38px}.proposal-heart{width:82px;height:82px;font-size:37px}.proposal-question p{font-size:25px}.proposal-question .button{width:100%;max-width:300px}.site-footer{padding-inline:24px}.site-footer p{font-size:20px}.footer-signature{font-size:17px!important}.modal{padding:16px}.modal-close{top:-37px;font-size:27px}.lightbox-art{height:52svh}.lightbox-meta h3{font-size:30px}.lightbox-nav{bottom:64px}.letter-paper{padding:64px 28px}.letter-paper:before{inset:12px}.letter-paper p{font-size:28px}.game-modal-content{padding:27px 18px;max-height:calc(100svh - 32px);overflow:auto}.game-modal-content h2{font-size:42px}.quiz-question{font-size:27px}.secret-panel__inner{padding:58px 22px}.secret-panel h2{font-size:48px;line-height:.9}.secret-panel p:not(.eyebrow){font-size:20px}}
+@media(max-width:380px){.opening__name{font-size:clamp(54px,19vw,78px)}.hero h2{font-size:49px}.section-heading h2{font-size:47px}.brand{font-size:11px}.brand__mark{width:26px;height:26px}.icon-button,.menu-toggle{width:30px;height:30px}.letters-grid{grid-template-columns:1fr}.envelope{min-height:210px}.games-grid{gap:8px}.game-card{min-height:250px}.proposal h2{font-size:51px}}
+@media(prefers-reduced-motion:reduce){.reveal.visible .eyebrow,.reveal.visible h2,.reveal.visible .section-heading__copy,.reveal.visible .hero__intro,.reveal.visible .hero__actions,.section-heading h2 em,.hero h2 em,.proposal h2 em{animation:none}}
+
+/* Functional repair styling: same visual language, new states only */
+.memory-art.has-image{background-size:cover;background-position:center}.memory-art.has-image:after{background:linear-gradient(transparent 35%,rgba(0,0,0,.72))}.memory-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.memory-slot-action{position:absolute;right:10px;bottom:10px;z-index:4;padding:7px 9px;border:1px solid rgba(248,240,230,.35);border-radius:999px;background:rgba(9,7,10,.56);color:var(--ivory);font-size:9px;letter-spacing:.08em;text-transform:uppercase;opacity:0;transform:translateY(5px);transition:.25s}.memory-art:hover .memory-slot-action,.memory-slot-action:focus-visible{opacity:1;transform:none}.portrait-art .memory-slot-action{opacity:0;bottom:14px;right:14px}.portrait-art:hover .memory-slot-action,.portrait-art .memory-slot-action:focus-visible{opacity:1}.gallery-toolbar__actions{display:flex;align-items:center;gap:24px}.date-stamp--secondary{margin-top:18px;padding-top:14px}.anniversary-card--secondary{background:linear-gradient(110deg,rgba(169,155,199,.14),transparent)}.catch-controls,.notes-footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.catch-controls .button{padding:11px 15px}.game-feedback{min-height:22px;color:var(--muted);font:17px var(--serif);margin:18px 0 0}.game-feedback.success{color:var(--gold)}.game-feedback.playful{color:var(--blush)}.hidden-note{width:42px;height:42px;border:1px solid rgba(216,180,122,.25);border-radius:50%;background:rgba(9,7,10,.34);display:grid;place-items:center}.hidden-note.hinted{animation:noteHint .45s ease-in-out 3;border-color:var(--gold);box-shadow:0 0 22px rgba(216,180,122,.55)}@keyframes noteHint{50%{transform:scale(1.18)}}.secret-progress{margin:26px 0 18px;color:var(--gold);font-size:11px;letter-spacing:.1em;text-transform:uppercase}.secret-final-button[hidden]{display:none}.lightbox-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#100a10}.lightbox-art.has-image:after{display:none}.lightbox-slot-note{position:absolute;inset:0;display:grid;place-items:center;font:26px var(--script);color:rgba(255,255,255,.68)}.media-modal-content{position:relative;z-index:2;width:min(940px,100%);max-height:92svh;overflow:auto;background:var(--ink-2);border:1px solid var(--line);padding:38px}.media-modal-content h2{font:56px var(--serif);margin:16px 0 10px}.media-status,.media-footnote{color:var(--muted);font:15px/1.4 var(--serif)}.media-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:25px 0}.media-controls input[type=search],.media-controls select{min-height:42px;padding:0 12px;border:1px solid var(--line);background:transparent;color:var(--ivory);font:12px var(--sans)}.media-controls input[type=search]{flex:1 1 190px}.media-controls select{flex:0 1 170px}.media-upload-label{padding:12px 16px!important;font-size:10px!important}.media-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.media-item{border:1px solid var(--line);background:rgba(255,255,255,.04);padding:9px}.media-item img{width:100%;aspect-ratio:1.1;object-fit:cover;background:linear-gradient(145deg,#30101c,#655273)}.media-item strong{display:block;font:20px var(--serif);margin-top:8px}.media-item span{display:block;color:var(--gold);font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:3px}.media-item__actions{display:flex;align-items:center;gap:12px;margin-top:12px}.media-item__actions .button{padding:8px 10px;font-size:10px}.media-item__actions .text-button{font-size:9px;color:var(--muted)}.media-empty{grid-column:1/-1;padding:28px;border:1px dashed var(--line);color:var(--muted);font:20px var(--serif)}.media-auth{padding:15px 0 2px;border-bottom:1px solid var(--line)}.media-auth-fields{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.media-auth-fields input{min-height:40px;min-width:150px;flex:1 1 170px;padding:0 10px;border:1px solid var(--line);background:transparent;color:var(--ivory);font:12px var(--sans)}.media-auth-fields .button{padding:10px 13px;font-size:9px}.media-auth-fields .text-button{font-size:9px}
+@media(max-width:600px){.gallery-toolbar__actions{width:100%;display:flex;justify-content:space-between;gap:12px}.memory-slot-action{opacity:1;transform:none;font-size:8px;padding:6px 7px}.portrait-art .memory-slot-action{opacity:1}.media-modal-content{padding:30px 18px}.media-modal-content h2{font-size:43px}.media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.media-item{padding:7px}.media-item strong{font-size:17px}.media-item__actions{display:block}.media-item__actions .button,.media-item__actions .text-button{margin-top:7px}.media-auth-fields input{flex-basis:100%}.media-auth-fields .button{flex:1}.date-stamp--secondary{margin-top:14px}.catch-controls .button{flex:1}.secret-progress{line-height:1.4}}
+@media(prefers-reduced-motion:reduce){.hidden-note.hinted{animation:none}.memory-slot-action{transition:none}}
+
+/* Shared admin + media picker (uses the existing design tokens) */
+body:not(.is-admin) .memory-slot-action,body:not(.is-admin) #managePhotosButton{display:none!important}
+.admin-entry{position:absolute;left:5vw;bottom:14px;font-size:9px;opacity:.4}
+.admin-entry:hover,.admin-entry:focus-visible{opacity:1}
+.site-footer{position:relative}
+.media-modal-content{max-width:100%;overflow-x:hidden}
+.media-tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0}
+.media-tabs .filter-button,.media-modal-content .button,.media-modal-content .text-button{min-height:44px}
+.media-auth-fields{margin:18px 0}
+.media-auth-fields select{min-height:44px;padding:0 10px;border:1px solid var(--line);background:var(--ink-2);color:var(--ivory);font:12px var(--sans);flex:1 1 200px}
+.media-modal-content h3{font:28px var(--serif);margin:26px 0 10px}
+button.media-item{text-align:left;cursor:pointer;color:inherit;font:inherit;min-width:0}
+.media-item.is-current{outline:1px solid var(--gold)}
+.media-foot{margin-top:20px;flex-wrap:wrap}
+.q-row{display:flex;gap:12px;align-items:flex-start;padding:10px;margin-bottom:10px;border:1px solid var(--line)}
+.q-row.error,.q-row.rejected{border-color:#c0505c}
+.q-row>img{width:72px;height:72px;object-fit:cover;flex:none}
+.q-main{flex:1;min-width:0;display:grid;gap:6px}
+.q-main strong{font:16px var(--serif);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.q-main input,.q-main select{min-height:40px;padding:0 10px;border:1px solid var(--line);background:transparent;color:var(--ivory);font:12px var(--sans);width:100%}
+.q-main select{background:var(--ink-2)}
+.q-main small{color:var(--muted);font-size:11px}
+.bar{height:3px;background:var(--line)}.bar i{display:block;height:100%;background:var(--gold);transition:width .2s}
+.q-actions{display:grid;gap:6px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.stat-grid div{border:1px solid var(--line);padding:14px}
+.stat-grid b{display:block;font:40px var(--serif)}.stat-grid span{color:var(--gold);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.thumb-row{display:flex;gap:8px;overflow-x:auto}.thumb-row button{flex:none;width:72px;height:72px;padding:0;border:0;background:none}
+.thumb-row img,.row img{width:100%;height:100%;object-fit:cover}
+.rows{display:grid;gap:8px}
+.row{display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:inherit;text-align:left;font:inherit;width:100%}
+.row img,.empty-thumb{width:52px;height:52px;flex:none;object-fit:cover}
+.empty-thumb{border:1px dashed var(--line)}
+.row span{flex:1;min-width:0}.row strong{display:block;font:18px var(--serif);overflow:hidden;text-overflow:ellipsis}.row small{color:var(--muted);font-size:11px}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;margin-top:14px}
+.ed>img{width:100%;max-height:420px;object-fit:cover}
+.media-item__form{display:grid;gap:10px}
+.media-item__form label{display:grid;gap:4px;font-size:11px;color:var(--muted)}
+.media-item__form input:not([type=checkbox]),.media-item__form textarea,.media-item__form select{padding:10px;border:1px solid var(--line);background:transparent;color:var(--ivory);font:13px var(--sans);width:100%;min-height:44px}
+.media-item__form select{background:var(--ink-2)}
+.media-check{display:flex!important;align-items:center;gap:8px;grid-auto-flow:column}
+@media(max-width:600px){.stat-grid{grid-template-columns:repeat(2,1fr)}.ed{grid-template-columns:1fr}.media-item__actions{display:flex;flex-wrap:wrap}.media-controls select,.media-controls input[type=search]{flex:1 1 100%}.q-row{flex-wrap:wrap}.q-actions{grid-auto-flow:column;width:100%}}
+
+.pick-big{display:flex;justify-content:center;align-items:center;width:100%;min-height:96px;border:1px dashed var(--gold)!important;font-size:12px!important;cursor:pointer}
+
+/* Admin close button: always visible in the top-right corner of the screen */
+.media-modal-content .modal-close{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:90;width:46px;height:46px;border-radius:50%;background:var(--ink-2);border:1px solid var(--gold);color:var(--ivory);font-size:28px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+/* Pages */
+.page-off{display:none!important}
+.page-next{display:flex;justify-content:center;padding:10px 6vw 90px}
+/* Surprise page */
+.surprise{position:fixed;inset:0;z-index:95;display:none;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#6b1d38 0%,#2a0b17 55%,#12060b 100%)}
+.surprise.open{display:grid}
+.surprise.open:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(255,236,214,.95),rgba(255,190,205,.5) 30%,transparent 62%);animation:sflash 1.1s ease-out forwards;pointer-events:none}
+@keyframes sflash{0%{opacity:0;transform:scale(.2)}20%{opacity:1}100%{opacity:0;transform:scale(2.4)}}
+.surprise__flowers{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.flower{position:absolute;left:50%;top:50%;font-size:calc(24px*var(--s));line-height:1;opacity:0;animation:sburst 1.5s cubic-bezier(.12,.9,.25,1) var(--d) forwards}
+@keyframes sburst{0%{opacity:0;transform:translate(-50%,-50%) scale(0) rotate(0)}12%{opacity:1}100%{opacity:1;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1) rotate(var(--r))}}
+.petal{position:absolute;top:-8vh;left:var(--x);font-size:calc(16px*var(--s));opacity:0;animation:sfall var(--t) linear var(--d) infinite}
+@keyframes sfall{0%{opacity:0;transform:translateY(0) rotate(0)}10%{opacity:.9}100%{opacity:.9;transform:translateY(115vh) rotate(var(--r))}}
+.surprise__center{position:relative;z-index:2;margin:0;text-align:center;display:grid;gap:22px;justify-items:center;padding:20px;animation:spop 1s cubic-bezier(.2,1.5,.4,1) .55s both}
+@keyframes spop{0%{opacity:0;transform:scale(.2) rotate(-8deg)}100%{opacity:1;transform:none}}
+.surprise__center img{width:min(70vw,300px);height:auto;border-radius:24px;background:#fff;padding:10px;box-shadow:0 20px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.4)}
+.surprise__center figcaption{font:clamp(26px,7vw,46px) var(--serif);letter-spacing:.06em;color:#ffe7ef;text-shadow:0 2px 24px rgba(255,120,160,.7)}
+.surprise__back,.surprise__replay{position:absolute;z-index:3;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.25);color:#fff;font:11px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.surprise__back{top:max(14px,env(safe-area-inset-top));left:14px}
+.surprise__replay{bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%)}
+@media(prefers-reduced-motion:reduce){.petal{display:none}}
+.site-shell:not(.visible){display:none}
+.site-shell.visible{animation:shellIn .8s ease both}
+@keyframes shellIn{from{opacity:0}to{opacity:1}}
+.modal .modal-close,.secret-panel .modal-close{position:fixed!important;top:max(12px,env(safe-area-inset-top))!important;right:12px!important;z-index:90;width:46px;height:46px;border-radius:50%;background:var(--ink-2);border:1px solid var(--gold);color:var(--ivory);font-size:28px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.modal-back{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:90;min-height:46px;padding:0 18px;border-radius:23px;background:var(--ink-2);border:1px solid var(--gold);color:var(--ivory);font:11px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.page-next{gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+  <div class="page-loader" id="pageLoader"><span class="loader-orbit"></span><p>Opening a little universe…</p></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <section class="opening" id="opening" aria-label="Opening screen">
+    <div class="opening__stars" id="openingStars"></div>
+    <div class="opening__content">
+      <p class="eyebrow fade-up">A little universe made by <span>Baby Poh</span></p>
+      <p class="opening__line fade-up delay-1">Somewhere in this universe, there is a girl who owns my heart…</p>
+      <h1 class="opening__name fade-up delay-2">Rasmalai<span class="serif-dot">.</span></h1>
+      <p class="signature fade-up delay-3">for the one who makes every constellation feel closer</p>
+      <button class="button button--gold fade-up delay-4" id="enterButton">Enter my heart <span>♥</span></button>
+    </div>
+    <div class="opening__footer"><span>04</span><i></i><span>10.04.26</span></div>
+  </section>
+
+  <main class="site-shell" id="siteShell" aria-hidden="true">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Rasmalai's Little Universe home"><span class="brand__mark">♥</span><span>Rasmalai's<br><em>little universe</em></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#story">Our story</a><a href="#memories">Memories</a><a href="#letters">Letters</a><a href="#games">Play</a><a href="#universe">Secret world</a><a href="#admin" data-admin-link>Admin</a>
+      </nav>
+      <div class="header-actions"><button class="icon-button" id="themeToggle" aria-label="Switch theme">◐</button><button class="icon-button music-button" id="musicToggle" aria-label="Toggle music">♫</button><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+    </header>
+    <div class="mobile-nav" id="mobileNav"><a href="#story">Our story</a><a href="#memories">Memories</a><a href="#letters">Letters</a><a href="#games">Play</a><a href="#universe">Secret world</a><a href="#admin" data-admin-link>Admin</a></div>
+
+    <section class="hero section-pad" id="home" data-page="home">
+      <div class="hero__ambient"></div><div class="hero__orbit hero__orbit--one"></div><div class="hero__orbit hero__orbit--two"></div>
+      <div class="hero__copy reveal"><p class="eyebrow">Chapter one <span>·</span> the beginning</p><h2>Hey Rasmalai,<br><em>this little universe</em><br>belongs to you.</h2><p class="hero__intro">Every heartbeat has a story, and somehow, all of mine lead to you.</p><div class="hero__actions"><a class="button button--light" href="#memories">Explore our memories <span>↗</span></a><button class="text-button" id="secretHint">Discover a secret <span>✦</span></button></div></div>
+      <div class="hero__portrait reveal delay-2"><div class="portrait-card"><div class="portrait-art"><span class="portrait-sun"></span><span class="portrait-flower flower-one">✽</span><span class="portrait-flower flower-two">✽</span><span class="portrait-caption">A frame for<br>our favorite memory</span><button class="memory-slot-action" data-photo-slot="hero" aria-label="Manage hero photo">Add photo</button></div><div class="portrait-card__footer"><span>made with all my love</span><b>BP ♥ R</b></div></div><div class="hero__scribble">you + me<br><span>somewhere</span></div></div>
+      <div class="scroll-cue"><span>Scroll to wander</span><i></i></div>
+    </section>
+
+    <section class="intro-strip" data-page="home"><p>For the girl who turns ordinary moments into <em>favorite memories.</em></p><span>✦</span><p>For Rasmalai, always.</p></section>
+
+    <section class="story section-pad" id="story" data-page="story"><div class="section-heading reveal"><p class="eyebrow">Chapter two <span>·</span> our story</p><h2>Some dates are just dates.<br><em>This one feels like a doorway.</em></h2><p class="section-heading__copy">A small timeline for the moments we never want to lose. Edit every chapter until it sounds exactly like us.</p></div><div class="story__grid"><div class="story__counter reveal"><span class="counter-label">Together for</span><strong id="elapsedCounter">00 <small>days</small></strong><div class="counter-sub"><span id="elapsedDetail">00:00:00:00</span><span>and counting</span></div><div class="date-stamp">Together since <b>13.09.26</b></div><div class="date-stamp date-stamp--secondary">First date <b>04.10.26</b></div></div><div class="timeline reveal delay-1" id="timeline"></div></div><div class="anniversary-card reveal"><div><p class="eyebrow">Next relationship anniversary</p><h3>One more orbit around the sun.</h3></div><div class="anniversary-count"><strong id="anniversaryCounter">000</strong><span>days<br>to go</span></div></div><div class="anniversary-card anniversary-card--secondary reveal"><div><p class="eyebrow">Next first-date anniversary</p><h3>Another October to remember.</h3></div><div class="anniversary-count"><strong id="firstDateCounter">000</strong><span>days<br>to go</span></div></div></section>
+
+    <section class="memories section-pad" id="memories" data-page="memories"><div class="section-heading section-heading--split reveal"><div><p class="eyebrow">Chapter three <span>·</span> the scrapbook</p><h2>Little frames of<br><em>something beautiful.</em></h2></div><p class="section-heading__copy">Twelve spaces for the photographs, silly screenshots, and tiny moments that make this story ours.</p></div><div class="gallery-toolbar reveal"><div class="gallery-filter"><button class="filter-button active" data-filter="all">All frames</button><button class="filter-button" data-filter="favorite">Favorites</button></div><div class="gallery-toolbar__actions"><button class="text-button" id="slideshowButton">Start slideshow <span>→</span></button><button class="text-button" id="managePhotosButton">Manage photos <span>✦</span></button></div></div><div class="gallery" id="gallery"></div></section>
+
+    <section class="letters section-pad" id="letters" data-page="letters"><div class="section-heading reveal"><p class="eyebrow">Chapter four <span>·</span> words from Baby Poh</p><h2>Open when you<br><em>need a little love.</em></h2><p class="section-heading__copy">Five small envelopes plus one secret final letter. Click a seal to open one.</p></div><div class="letters-grid" id="lettersGrid"></div></section>
+
+    <section class="universe section-pad" id="universe" data-page="universe"><div class="universe__sky" id="universeSky"></div><div class="universe__copy reveal"><p class="eyebrow">Chapter five <span>·</span> our little universe</p><h2>Find the things<br>that <em>glow.</em></h2><p>Click the stars. The moon has something to tell you.</p><button class="button button--outline" id="moonButton">Ask the moon <span>☾</span></button><div class="universe-progress"><span id="starProgress">0</span> / 5 stars discovered</div></div><div class="moon" id="moon"><span></span></div><div class="constellation" id="constellation"></div></section>
+
+    <section class="games section-pad" id="games" data-page="games"><div class="section-heading section-heading--split reveal"><div><p class="eyebrow">Chapter six <span>·</span> little games</p><h2>Stay for the<br><em>playful parts.</em></h2></div><p class="section-heading__copy">A few tiny games for the girl who deserves a universe with secret doors, falling hearts, and very biased quiz results.</p></div><div class="games-grid"><article class="game-card game-card--quiz reveal"><span class="game-number">01</span><span class="game-icon">✦</span><h3>How well do<br>you know me?</h3><p>Ten questions. One very affectionate result.</p><button class="button button--small" data-game="quiz">Play quiz <span>↗</span></button></article><article class="game-card game-card--catch reveal delay-1"><span class="game-number">02</span><span class="game-icon">♡</span><h3>Catch the<br>falling hearts</h3><p>Catch as many as you can before time floats away.</p><button class="button button--small" data-game="catch">Play game <span>↗</span></button></article><article class="game-card game-card--secret reveal delay-2"><span class="game-number">03</span><span class="game-icon">⌁</span><h3>Unlock a<br>secret message</h3><p>A tiny riddle stands between you and a hidden note.</p><button class="button button--small" data-game="secret">Unlock <span>↗</span></button></article><article class="game-card game-card--notes reveal delay-3"><span class="game-number">04</span><span class="game-icon">✽</span><h3>Find the<br>love notes</h3><p>Six notes are hiding here. Find every one.</p><button class="button button--small" data-game="notes">Search <span>↗</span></button></article></div></section>
+
+    <section class="proposal section-pad" id="ask" data-page="ask"><div class="proposal__glow"></div><div class="proposal__content reveal"><p class="eyebrow">One more thing</p><h2>There's something<br>I've been wanting<br>to <em>ask you…</em></h2><button class="proposal-heart" id="proposalHeart" aria-label="Reveal the question"><span>♥</span></button><div class="proposal-question" id="proposalQuestion"><p>Rasmalai, will you keep making beautiful memories with your Baby Poh?</p><div><button class="button button--gold proposal-response" data-response="Of course, Baby Poh! ♥">Of course, Baby Poh! <span>♥</span></button><button class="button button--outline proposal-response" data-response="Then come here first. 🥺">Let me hug you first! <span>→</span></button></div></div></div></section>
+
+    <footer class="site-footer"><div><span class="brand__mark">♥</span><p>To the girl who makes<br>my universe feel complete.</p></div><p class="footer-signature">With all my love,<br><em>Baby Poh</em><br><small>Forever your biggest fan.</small></p><button class="text-button admin-entry" id="adminEntry" type="button">✦ Admin</button><button class="back-top" id="backTop">↑ <span>Back to top</span></button></footer>
+  </main>
+
+  <div class="modal" id="lightbox" aria-hidden="true"><div class="modal__backdrop" data-close="lightbox"></div><div class="lightbox-content"><button class="modal-close" data-close="lightbox" aria-label="Close">×</button><button class="modal-back" data-close="lightbox" type="button">← Back</button><button class="lightbox-nav prev" id="galleryPrev" aria-label="Previous memory">←</button><div class="lightbox-art" id="lightboxArt"></div><div class="lightbox-meta"><span id="lightboxDate"></span><h3 id="lightboxTitle"></h3><p id="lightboxCaption"></p></div><button class="lightbox-nav next" id="galleryNext" aria-label="Next memory">→</button></div></div>
+  <div class="modal" id="letterModal" aria-hidden="true"><div class="modal__backdrop" data-close="letterModal"></div><div class="letter-modal-content"><button class="modal-close" data-close="letterModal">×</button><button class="modal-back" data-close="letterModal" type="button">← Back</button><span class="eyebrow" id="letterEyebrow"></span><div class="letter-paper"><p id="letterBody"></p><span>Always,<br><em>Baby Poh</em></span></div></div></div>
+  <div class="modal" id="gameModal" aria-hidden="true"><div class="modal__backdrop" data-close="gameModal"></div><div class="game-modal-content"><button class="modal-close" data-close="gameModal">×</button><button class="modal-back" data-close="gameModal" type="button">← Back</button><div id="gameMount"></div></div></div>
+  <div class="secret-panel" id="secretPanel" aria-hidden="true"><div class="secret-panel__inner"><button class="modal-close" id="secretClose">×</button><button class="modal-back" id="secretBack" type="button">← Back</button><p class="eyebrow">You found the hidden room</p><h2 id="secretTitle">A secret for you.</h2><p id="secretBody"></p><div id="secretProgress" class="secret-progress"></div><button class="button button--gold secret-final-button" id="finalLetterButton" hidden>Open the final letter <span>♥</span></button><div class="secret-spark">✦ ♥ ✦</div></div></div>
+    <div class="modal" id="mediaModal" aria-hidden="true"><div class="modal__backdrop" data-close="mediaModal"></div><div class="media-modal-content"><button class="modal-close" data-close="mediaModal" aria-label="Close photo library">×</button><p class="eyebrow">Shared photo library</p><h2 id="mediaTitle">Photo library.</h2><p class="media-status" id="mediaStatus"></p><div id="mediaBody"></div></div></div>
+  <div class="modal" id="adminModal" aria-hidden="true"><div class="modal__backdrop" data-close="adminModal"></div><div class="media-modal-content"><button class="modal-close" data-close="adminModal" aria-label="Close dashboard">×</button><div id="adminBody"></div></div></div>
+  <div class="surprise" id="surprisePage" aria-hidden="true"><button class="surprise__back" id="surpriseBack" type="button">← Back</button><div class="surprise__flowers" id="surpriseFlowers"></div><figure class="surprise__center"><img src="data:image/webp;base64,UklGRuQLAABXRUJQVlA4WAoAAAAIAAAAxAAA5QAAVlA4IAYLAADQNwCdASrFAOYAPtFiqVCoJSQipLJK0QAaCWlu3WBfyMqFZ7equJ/6f/1ztJ/zPhf4nPY8om4z+Yfar9L/d/QbvZ4AXr3/T7yKAL6yd9N84epn1y/5nuAd9l4SVAX+df3P9c/ZF0XfV3o/kfAe3uqVtnyg/WAnl06boAsrnx0mLK8wnh234F9PeY+5rfiCuiMPRgQ+lG3THHm1Q1drqDqX/s4Husx8SBvQtPoerbn5jolzvGpZ69dixiAeYBBUdve6kdSpZ1GZ3I443DjixaYsIbPTpu0C6puz+yAmLe/CenTdlYVvm/7e/j+F7AHl3LRnWyQtZUIE0NbZCmFJAVz9/RAp1VVGVE6dEVTTdoFe618JOdpt5zbt2Zqh/4SziEzB1fZb7fOw/KndXmDmyJ6URpsZ80hoPp7eiv8u/rTOcz9yRRI+jtpLABEBosTIqm54Hy4w+JUgN+7GO1naG6oOF0AB5kIG0QTYIRLrJ4iDxOksTgN///zfmKSW5YFf1Tc7uW7duzr7jx8U/4P3DETBos9MMb5EdxI3CqtnPx2phDfrTvmGLqb1MEnP6Z5znt5su2IJaoDZAOYoisgxU+IcDTRFRSEUAAD+9qV8L+RhG5N54MFEI4C8qe3V73g+vqTu4hIqSrkmI31DoPD9MqxmqxlsGaVhjFD6mUXYmCFzQcygcs9kaN3VUOPvVUAZWF9xLaQ4u98wNu5GkPKwRs0T3oH4UaRBi/PJa+/xumUha1bVAZnIyIp1CK8fvUImJn1Nh8PRC7grtBinxMNzPFdkBxpbGP1TbS1VP7VjaLB/YXX5mHNO38OogGJdQ/vAsQmvRl42Q6ldEO+EUHtaKP7VteZfKH4/mTHcQPl/eIWy13DqgzJ1RDVL9f0s3x/X1x0p4q1csaVOTCcg03yKv3p7AjN2GWEO+rWUMh8UmBrvdZnu6bldAsurJOgM1q5fAHngSyy/f+2FKV9bYYuY2K8XTS14ulPomqxxg08tSxB+RkDb1IqmLZLRS1JDUyC0WL8jwnkvTzXoppVM+2SDFSfsteOWenjeH5ySvSwCAaqJ7G75DE7JXlbu+RIlS7t6E+9EbDIUAj8yarhUGlMa/0Cvu6hbVipAq81Suhx6W31v/TapxjuBnXo9tSbx9zIZoYisbJGuV5D0pSTazqeW4puDxtb29JefAJRpdxKmezyHCbef2dEVE1iMk0yVS6A+SqKWylQuUi07k0pQw4S6NBhiITGV/6b5b8ypzSlJSwyjAr88GpMluWV+t54jf/zCmfCND2ksOXbs1CW8m7nPdvyOu4luX9SwaGEb/N1T0pnivs804LPWaiXvrVFCcbbw/ucwZsay+jhic2CAuh6LeDGnY6DsBtln8/5t/Oo/EUjCkaImcnJGLkn9yKOuvR7s+Zl0I4h0v37GLQsKFKPrfJett2QKfUg/BO3j8q/f3e6Brlcoo0PyOR15gO5DNusK5u/byIchZIVPY0mX6q72qK8deKFZo94w+Dd2HzXq73equ29uyuI8nN32cA64jI5trfSZIMastKgkuLeRFuPD6QvZAAY8nqk81a92SxaC1U2SSx3vG3ShhGivJcQ9VQXAkwrrp1t0zOADAi3JD6OAnZvoUoXCflPPTRKKFvIIldwbiG4PpTY8UHY1NRGMlBTMHAAHZ4OkqSyIw7qP9H04pNYxJ5wKWyqvWu+o9ZnM2/cBCAWVQpp+Us281XojmbGbMEhGJaSbvMqr3EMr5YyxY3ja4zXUIKiIi/FSE19XIerficGrumOy4+J3pK9y1dxQj4k5BzJrTFTDepZwC9fp9TLTsYqDSyMHgUOUtz2Bfo7cTTOOEH5iwCQdYeh/QH2tZY+XOU5bYFtYc60gBOYYDXryYVPlhNVsZSl4UwiTkKPzeK2moQ8OOt38jI4sqlqETQPTFgXpgXdjBuz9/Uv849KKYk3w8U6GoG6QWxA0LEH+N3Zpr33lViiXcI5HQ5ibchMDuOhXPurJ7kx6n6rEzz31VzYQHsV070VPCfychEC6vAUbswPuCtMr+uR1kJUybWuVb07JWpNcoeOMfLPskEnproBNvkYRxxgOuLEkaHnpJlHeW0BAC4M1QUwTjpLN6Nbg98PrVAgPh5og5m8hYHuAnIQlLxlv+jhRWKbIo76eyNNtGt/Slwi0AoMLHIp1MUYvNLEpn7RXUU+OwIyv6+SIvSgdF/fF2zTuIPdzFAwAJuF4ZtNb2v4kt8aZYxRqipaa8AIWy/iBV1VUL5WHGK9gL4SorLwzXPw+nyl+OQXLYNklnaLEUZHJiFvigCQ4+T76PpaCriferjSxov1RR9rncibwD+/TH4qiZwkxpDyY/qAeVF7/arxZHabYDNgZzWIEIKIPYqJlS9KckrmFKp00MCMnGWsaJkzWWAB/9e5luxGHtZ5nOqf9WIInJX65qKi4uFZWK5mIT+oQMGy0KGDg7U0CbmSuiebEMpFihTe8LaqnpPdnLHsBhW/GstIV0tD45tcGIIpM5Jww9E5y/WXuRhU18v8r1wgrrEF+cSW7lbAQ+hDc5Le/VYpGArrlgPFYrWb753YGj2bN+Hw2ZTB9MLbW9Nx5VbZ54uApxUB9UX/vhp0u6GPbsHnpRFtQpTkcn222qZBC2TZxqRGysL+UFKp5lp6PDaq8TjIizg70gLpYGxE2wgJ84X8EC3Tenqkms2q2Qp4879nHsLa7nVno1g1bMfEK4BYmHxbnN5bE6wfskVHj2CKH4fgegwHz+0aIzD0gUs85JDNlqI9WdBON4PfDVWKoNnnikgEBNs2/wUqA/3uotECuEvRSI5q29UlrgUC0/tLY/EyyhI71kiig0wBfPqV81SIJzVGkCSM6Ah1+MLuf7KtLpVPUqCFsmzwipCF17RxtLJq8dxcwElCqIE3U8PnWhomGa1vQZ8mYJDNjoqfOZeYmNFi0K64Phtz6VKsBvTDWtNXx2PlPfOrDjTFNPWJiLkgDQHsRTbrGop6Y7l8fYIq4O6+3ozNgfz4yXmx6VBvURNnCtOIiy/7SdGc/MSPQZTq5ltaX6kCbK/O0KmmQZKv5Sqwbjj8J8TUFfh5ew6IFjhmrHB5K0j2+gqedLfUHe2gwL/e7D8tMBlw7e0SH9/l8d+vVHycLLftwQ6Q/AnVMz/JV/G2Mu+BxX8QLR3AAw2wZxsb9EkdLGyM+MHRa4Wss67smondzghZ+CDOi6gcRSneM5y445qWXlEIigoT/QR3c6TW4NR2BBFeC5L8Hp9nqBdUTDxHX/ZDEKG7hHOf3b9P0Jj8I0vf1o5rMgEyiZmJYtbfVnn/UiUS9pKefkSS6PX87zUK8v3s/FoNbcP3GkdGAQwm77xR2sj7QmZ6va2Qv2TJ9pdlVRBmjf/Dth5UfQHOSiugOzKEGFT4pRsDB3fsr7sGWzfdlpSvqjzaKfACsQv/NXNUtvJaR4ysLD9RiDnyw9+05CbUhLjfloFbw3cGsocuhfIdB+KH5kFhF9na3X2jdlESccd/YDPviW18w0uKbwfy/QWmZbUIMLfqBgNVLMHX5adMaQChePeqGp8xVlEpB5yu11bQ65DkdPXkDMbuOyb1HKX7C3W7Q6MHoJI357SfCw4VJc5ovTLthQ7fVu3Ovueq+HITEpSrGKO/GHyjEtAj8JrnQUeu8uVmGgwD3xz8jIzdbbubtmKunn4uVOoGexe+b4dOqOaKQay00qpwld3/SGuXe4Do1cgvkHBmsho3XrjK0A6XNRZGfg4ZozOW8cILv0akFoAAAAEVYSUa3AAAASUkqAAgAAAABAEFXBwChAAAAFgAAAHsic3RpY2tlci1wYWNrLWlkIjoiY29tLmFuaW1lc2VucGFpY29sbGVjdGlvbi53YS5zdGlja2VyYXBwIHh4eHh4eHh4LXh4eHgtc2hlbC1sdGVhLXJ4eHh4eHh4eHh4eCIsInN0aWNrZXItcGFjay1uYW1lIjoiQVNDIiwic3RpY2tlci1wYWNrLXB1Ymxpc2hlciI6IlNoZWxsVGVhciJ9AA==" alt="A sweet sticker holding a rose"><figcaption>THIS IS FOR YOU PRINCESS</figcaption></figure><button class="surprise__replay" id="surpriseReplay" type="button">Replay 🌸</button></div>
+  <script type="module">
+const CONFIG = {
+  site: {
+    title: "Rasmalai's Little Universe",
+    relationshipStarted: { year: 2026, month: 9, day: 13 },
+    firstDate: { year: 2026, month: 10, day: 4 },
+    madeBy: 'Baby Poh',
+    name: 'Rasmalai',
+    audio: '',
+  },
+  media: {
+    // Fill these with the Supabase project URL and anon/publishable key when the shared library is configured.
+    supabaseUrl: 'https://rnhmftvlqsfavylukoyl.supabase.co',
+    supabaseAnonKey: 'sb_publishable_3zTjCEmC4f1NLwQqEODfrw_1kbC17jn',
+    bucket: 'rasmalai-memories',
+    openMode: true, // true = no login (temporary). Set to false and run supabase-restore-login.sql to re-enable the login.
+    table: 'media_library',
+  },
+  milestones: [
+    { index: '01', title: 'The beginning', date: 'September 13, 2026', copy: 'The relationship start date is configured separately from our first date.' },
+    { index: '02', title: 'Our first date', date: 'October 04, 2026', copy: 'A milestone kept separate so both dates remain accurate and meaningful.' },
+    { index: '03', title: 'The moment everything felt different', date: 'Your date here', copy: 'Write the small detail you never want to forget.' },
+    { index: '04', title: 'Our favorite moments', date: 'Always unfolding', copy: 'A collection of laughs, glances, and beautiful in-betweens.' },
+    { index: '05', title: 'Today & everything ahead', date: 'Forever in progress', copy: 'The best chapter is the one we are still writing together.' },
+  ],
+  memories: [
+    { id: 1, title: 'A frame waiting for us', date: 'Memory 01', caption: 'A place for a favorite memory', art: 'rose', image: '', category: 'memories', featured: true },
+    { id: 2, title: 'The softest kind of forever', date: 'Memory 02', caption: 'A place for a favorite memory', art: 'moon', image: '', category: 'memories', featured: false },
+    { id: 3, title: 'Little moments, loud heart', date: 'Memory 03', caption: 'A place for a favorite memory', art: 'petals', image: '', category: 'memories', featured: true },
+    { id: 4, title: 'A universe in one glance', date: 'Memory 04', caption: 'A place for a favorite memory', art: 'gold', image: '', category: 'memories', featured: false },
+    { id: 5, title: 'Keep this one close', date: 'Memory 05', caption: 'A place for a favorite memory', art: 'wine', image: '', category: 'memories', featured: true },
+    { id: 6, title: 'The next beautiful thing', date: 'Memory 06', caption: 'A place for a favorite memory', art: 'lavender', image: '', category: 'memories', featured: false },
+    { id: 7, title: 'Our favorite kind of quiet', date: 'Memory 07', caption: 'A place for a favorite memory', art: 'night', image: '', category: 'memories', featured: true },
+    { id: 8, title: 'Where the laughter lives', date: 'Memory 08', caption: 'A place for a favorite memory', art: 'blush', image: '', category: 'memories', featured: false },
+    { id: 9, title: 'One for the scrapbook', date: 'Memory 09', caption: 'A place for a favorite memory', art: 'star', image: '', category: 'memories', featured: true },
+    { id: 10, title: 'A tiny forever', date: 'Memory 10', caption: 'A place for a favorite memory', art: 'amber', image: '', category: 'memories', featured: false },
+    { id: 11, title: 'Still choosing you', date: 'Memory 11', caption: 'A place for a favorite memory', art: 'heart', image: '', category: 'memories', featured: true },
+    { id: 12, title: 'To be continued', date: 'Memory 12', caption: 'A place for a favorite memory', art: 'dusk', image: '', category: 'memories', featured: false },
+  ],
+  letters: [
+    { key: 'miss', label: 'When you miss me', eyebrow: 'Open when the distance feels loud', body: 'If you are reading this, imagine my hand finding yours. Whatever the day is asking of you, you do not have to carry it alone. Somewhere in this little universe, my heart is always making its way back to you.' },
+    { key: 'smile', label: 'When you need a smile', eyebrow: 'Open for emergency sunshine', body: 'Consider this your official permission to smile for no reason. You are my favorite plot twist, my sweetest thought, and the person who makes even ordinary minutes feel a little golden.' },
+    { key: 'laugh', label: 'When you want to laugh', eyebrow: 'Open when the room needs more mischief', body: 'Please remember that somewhere there is a husband who thinks your laugh is a better soundtrack than anything else. This letter is a tiny nudge to be wonderfully silly together today.' },
+    { key: 'love', label: 'When you wonder how much I love you', eyebrow: 'Open when you need the answer', body: 'More than a sentence can hold. More than a counter can measure. Enough to build a whole little universe and still leave room for every tomorrow we have not met yet.' },
+    { key: 'reason', label: 'For absolutely no reason', eyebrow: 'Open simply because you are you', body: 'No occasion needed. No perfect timing required. I just wanted you to know that loving you is one of my favorite things to do, and thinking of you is the easiest habit I have ever kept.' },
+  ],
+  finalLetter: { key: 'final', label: 'The secret final letter', eyebrow: 'Unlocked after the hidden world is complete', body: 'You found every little corner I left for you. If this universe has a center, it is you. Thank you for making a life of ordinary moments feel like the most beautiful story I know.' },
+  quiz: [
+    { q: 'Who steals more kisses?', a: ['Me', 'You', 'We both do', 'Still deciding'], correct: null },
+    { q: 'Who is more jealous?', a: ['Me', 'You', 'Neither of us', 'Depends on the day'], correct: null },
+    { q: 'Who is more clingy?', a: ['Me', 'You', 'Equally adorable', 'Ask again later'], correct: null },
+    { q: 'Who starts pillow fights?', a: ['Me', 'You', 'The pillows', 'Whoever laughs first'], correct: null },
+    { q: 'Who gives better hugs?', a: ['Me', 'You', 'A perfect tie', 'The answer is obvious'], correct: null },
+    { q: 'Who demands more attention?', a: ['Me', 'You', 'Both of us', 'The one reading this'], correct: null },
+    { q: 'Who initiates surprise kisses?', a: ['Me', 'You', 'We surprise each other', 'The sneakiest one'], correct: null },
+    { q: 'Who is the bigger troublemaker?', a: ['Me', 'You', 'Partners in crime', 'Absolutely both'], correct: null },
+    { q: 'Who wins a staring contest?', a: ['Me', 'You', 'We start laughing', 'Nobody blinks'], correct: null },
+    { q: 'Who makes ordinary evenings feel romantic?', a: ['Me', 'You', 'Both of us', 'Rasmalai'], correct: null },
+  ],
+  favouriteGirlAnswers: ['Noru', 'Norma', 'Rasmalai', 'Blue berry', 'Me'],
+  universeMessages: [
+    'You are the brightest thing in this sky.',
+    'Somewhere between a wish and a heartbeat: you.',
+    'The universe got one thing exactly right.',
+    'This star kept a secret: Baby Poh loves you.',
+    'Every constellation looks better with you in it.',
+  ],
+  notes: [
+    { icon: '✿', clue: 'A rose keeps a soft secret.', message: 'You make every room feel warmer.' },
+    { icon: '▣', clue: 'A frame remembers what matters.', message: 'You are my favorite thing to remember.' },
+    { icon: '✦', clue: 'A star knows the way home.', message: 'Every road feels better when it leads to you.' },
+    { icon: '✉', clue: 'An envelope is waiting patiently.', message: 'You are loved in every word I do not say out loud.' },
+    { icon: '♧', clue: 'A tiny bear is hiding somewhere cozy.', message: 'You make my soft side feel safe.' },
+    { icon: '▱', clue: 'A gift box holds one last surprise.', message: 'The best gift is getting to choose you again.' },
+  ],
+  secret: {
+    code: 'rasmalai',
+    title: 'You found the hidden room',
+    body: 'A secret corner for the girl who makes my universe feel complete. This message, like everything else here, is yours to rewrite until it sounds exactly like us.',
+  },
+};
+
+
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+const state = {
+  galleryIndex: 0,
+  galleryFilter: 'all',
+  stars: 0,
+  foundNotes: 0,
+  notesComplete: false,
+  favouriteGirlComplete: false,
+  audio: null,
+  audioReady: false,
+  counterTimer: null,
+  loaderTimer: null,
+  toastTimer: null,
+  slideshow: { active: false, timer: null },
+  gameCleanup: null,
+  mediaSlot: null,
+  mediaItems: [],
+  localMedia: [],
+  authSession: null,
+};
+
+const artMap = {
+  rose: 'radial-gradient(circle at 62% 25%,#c77a78,transparent 18%),linear-gradient(135deg,#30101c,#9c4e59 52%,#180914)',
+  moon: 'radial-gradient(circle at 68% 24%,#f4d9b1,transparent 14%),linear-gradient(140deg,#141027,#655273 60%,#171020)',
+  petals: 'radial-gradient(circle at 25% 30%,#efb0b7,transparent 9%),radial-gradient(circle at 75% 60%,#d8b47a,transparent 11%),linear-gradient(135deg,#5d2035,#170b15)',
+  gold: 'linear-gradient(120deg,#77572d,#e0c58e 45%,#332014)',
+  wine: 'radial-gradient(circle at 30% 20%,#c24e6d,transparent 15%),linear-gradient(140deg,#230914,#6a1b32)',
+  lavender: 'radial-gradient(circle at 60% 30%,#bfa8dc,transparent 16%),linear-gradient(140deg,#171126,#56406d)',
+  night: 'radial-gradient(circle at 70% 25%,#f7e1b1,transparent 5%),linear-gradient(140deg,#0d0e1e,#22264f)',
+  blush: 'radial-gradient(circle at 30% 20%,#e9aab8,transparent 20%),linear-gradient(140deg,#321321,#ad566d)',
+  star: 'radial-gradient(circle at 50% 50%,#f6dfac,transparent 6%),linear-gradient(140deg,#15152c,#563d72)',
+  amber: 'radial-gradient(circle at 30% 30%,#f1c87a,transparent 15%),linear-gradient(140deg,#32190d,#8c4c2b)',
+  heart: 'radial-gradient(circle at 50% 50%,#ed8ea5,transparent 8%),linear-gradient(140deg,#32101d,#81233e)',
+  dusk: 'linear-gradient(140deg,#150b1d,#8a4c6b 48%,#d49b80)',
+};
+
+const localDate = ({ year, month, day }) => new Date(year, month - 1, day, 0, 0, 0, 0);
+const normalize = (value) => String(value || '').trim().toLowerCase().replace(/\s+/g, ' ');
+const escapeHTML = (value) => String(value ?? '').replace(/[&<>'"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[character]));
+const formatDays = (value) => String(Math.max(0, value)).padStart(3, '0');
+
+function toast(message) {
+  const element = $('#toast');
+  if (!element) return;
+  element.textContent = message;
+  element.classList.add('show');
+  clearTimeout(state.toastTimer);
+  state.toastTimer = setTimeout(() => element.classList.remove('show'), 2800);
+}
+
+function openModal(id) {
+  const element = $('#' + id);
+  if (!element) return;
+  element.classList.add('open');
+  element.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(id) {
+  const element = $('#' + id);
+  if (!element) return;
+  if (id === 'lightbox') stopSlideshow({ close: false });
+  if (id === 'gameModal') cleanupGame();
+  element.classList.remove('open');
+  element.setAttribute('aria-hidden', 'true');
+  if (!$$('.modal.open, .secret-panel.open').length) document.body.style.overflow = '';
+}
+
+function initStars(target, count = 30, clickable = false) {
+  if (!target) return;
+  for (let i = 0; i < count; i += 1) {
+    const star = document.createElement('button');
+    star.className = 'star-dot' + (clickable ? ' clickable' : '');
+    star.style.left = `${Math.random() * 96 + 2}%`;
+    star.style.top = `${Math.random() * 88 + 4}%`;
+    star.style.animationDelay = `${Math.random() * 3}s`;
+    if (clickable) {
+      star.type = 'button';
+      star.setAttribute('aria-label', 'Discover star');
+      star.addEventListener('click', () => discoverStar(star, i));
+    }
+    target.appendChild(star);
+  }
+}
+
+function discoverStar(star, index) {
+  if (star.classList.contains('discovered')) return;
+  star.classList.add('discovered');
+  state.stars += 1;
+  $('#starProgress').textContent = state.stars;
+  toast(CONFIG.universeMessages[index % CONFIG.universeMessages.length]);
+  updateSecretProgress();
+  if (state.stars === 5) {
+    $('#constellation').classList.add('active');
+    toast('The constellation is complete. The final letter is getting closer. ♥');
+  }
+}
+
+function renderTimeline() {
+  const element = $('#timeline');
+  if (!element) return;
+  element.innerHTML = CONFIG.milestones.map((item) => `<article class="timeline-item"><div class="timeline-item__top"><span class="index">${escapeHTML(item.index)}</span><span class="date">${escapeHTML(item.date)}</span></div><h3>${escapeHTML(item.title)}</h3><p>${escapeHTML(item.copy)}</p></article>`).join('');
+}
+
+function memoryMarkup(memory) {
+  const image = memory.image ? `<img src="${escapeHTML(memory.image)}" alt="${escapeHTML(memory.title)}" loading="lazy" decoding="async">` : '';
+  return `<div class="memory-art ${memory.image ? 'has-image' : ''}" style="--art:${artMap[memory.art] || artMap.rose}">${image}<div class="memory-card__meta"><span>${escapeHTML(memory.date)}</span><strong>${escapeHTML(memory.title)}</strong></div>${memory.auto ? '' : `<button class="memory-slot-action" data-photo-slot="memory:${memory.id}" aria-label="Manage photo for ${escapeHTML(memory.title)}">${memory.image ? 'Edit photo' : 'Add photo'}</button>`}</div>`;
+}
+
+function renderGallery() {
+  const element = $('#gallery');
+  if (!element) return;
+  const memories = CONFIG.memories.filter((memory) => state.galleryFilter === 'all' || (state.galleryFilter === 'favorite' && memory.featured));
+  element.innerHTML = memories.map((memory) => `<article class="memory-card" data-id="${memory.id}">${memoryMarkup(memory)}<div class="memory-caption"><span>${escapeHTML(memory.caption)}</span><span>${memory.featured ? '♥' : ''}</span></div></article>`).join('');
+  $$('.memory-art img', element).forEach((image) => image.addEventListener('error', () => {
+    image.remove();
+    image.closest('.memory-art')?.classList.remove('has-image');
+    toast('This photo could not be loaded. The memory slot is still available.');
+  }));
+}
+
+function openLightbox(index, fromSlideshow = false) {
+  if (!fromSlideshow) stopSlideshow({ close: false });
+  const memory = CONFIG.memories[index];
+  if (!memory) return;
+  state.galleryIndex = index;
+  const art = $('#lightboxArt');
+  art.classList.toggle('has-image', Boolean(memory.image));
+  art.style.setProperty('--art', artMap[memory.art] || artMap.rose);
+  art.innerHTML = memory.image ? `<img src="${escapeHTML(memory.image)}" alt="${escapeHTML(memory.title)}" decoding="async">` : '<span class="lightbox-slot-note">A memory frame waiting for you</span>';
+  $('#lightboxDate').textContent = memory.date;
+  $('#lightboxTitle').textContent = memory.title;
+  $('#lightboxCaption').textContent = memory.caption;
+  openModal('lightbox');
+}
+
+function moveGallery(direction) {
+  state.galleryIndex = (state.galleryIndex + direction + CONFIG.memories.length) % CONFIG.memories.length;
+  openLightbox(state.galleryIndex, state.slideshow.active);
+}
+
+function startSlideshow() {
+  stopSlideshow({ close: false });
+  state.slideshow.active = true;
+  state.galleryIndex = 0;
+  openLightbox(0, true);
+  state.slideshow.timer = setInterval(() => {
+    if (!state.slideshow.active) return;
+    moveGallery(1);
+  }, 4000);
+  toast('Slideshow started. Press Escape or × to stop.');
+}
+
+function stopSlideshow({ close = true } = {}) {
+  if (state.slideshow.timer) clearInterval(state.slideshow.timer);
+  state.slideshow.timer = null;
+  state.slideshow.active = false;
+  if (close && $('#lightbox')?.classList.contains('open')) {
+    $('#lightbox').classList.remove('open');
+    $('#lightbox').setAttribute('aria-hidden', 'true');
+    if (!$$('.modal.open, .secret-panel.open').length) document.body.style.overflow = '';
+  }
+}
+
+function renderLetters() {
+  const element = $('#lettersGrid');
+  if (!element) return;
+  element.innerHTML = CONFIG.letters.map((letter, index) => `<button class="envelope" type="button" data-letter="${escapeHTML(letter.key)}"><span class="envelope__number">0${index + 1}</span><span class="envelope__seal">♥</span><h3>${escapeHTML(letter.label)}</h3><p>${escapeHTML(letter.eyebrow)}</p></button>`).join('');
+}
+
+function openLetter(letter) {
+  if (!letter) return;
+  $('#letterEyebrow').textContent = letter.eyebrow;
+  $('#letterBody').textContent = letter.body;
+  openModal('letterModal');
+}
+
+function updateCounters() {
+  const now = new Date();
+  const started = localDate(CONFIG.site.relationshipStarted);
+  const difference = Math.max(0, now.getTime() - started.getTime());
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor(difference / 3600000) % 24;
+  const minutes = Math.floor(difference / 60000) % 60;
+  const seconds = Math.floor(difference / 1000) % 60;
+  $('#elapsedCounter').innerHTML = `${String(days).padStart(2, '0')} <small>days</small>`;
+  $('#elapsedDetail').textContent = `${String(days).padStart(2, '0')}:${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+  $('#anniversaryCounter').textContent = formatDays(daysUntilNextAnniversary(CONFIG.site.relationshipStarted, now));
+  $('#firstDateCounter').textContent = formatDays(daysUntilNextAnniversary(CONFIG.site.firstDate, now));
+}
+
+function daysUntilNextAnniversary(record, now = new Date()) {
+  let next = new Date(now.getFullYear(), record.month - 1, record.day, 0, 0, 0, 0);
+  if (next <= now) next = new Date(now.getFullYear() + 1, record.month - 1, record.day, 0, 0, 0, 0);
+  return Math.ceil((next.getTime() - now.getTime()) / 86400000);
+}
+
+function showGame(game) {
+  cleanupGame();
+  openModal('gameModal');
+  const mount = $('#gameMount');
+  if (game === 'quiz') state.gameCleanup = startQuiz(mount);
+  if (game === 'catch') state.gameCleanup = startCatch(mount);
+  if (game === 'secret') state.gameCleanup = startFavouriteGirlGame(mount);
+  if (game === 'notes') state.gameCleanup = startNotes(mount);
+}
+
+function cleanupGame() {
+  if (typeof state.gameCleanup === 'function') state.gameCleanup();
+  state.gameCleanup = null;
+  if ($('#gameMount')) $('#gameMount').innerHTML = '';
+}
+
+function startQuiz(mount) {
+  let index = 0;
+  let answered = 0;
+  let score = 0;
+  const render = () => {
+    if (index >= CONFIG.quiz.length) {
+      mount.innerHTML = `<div class="game-result"><p class="eyebrow">Quiz complete</p><strong>${score}/${CONFIG.quiz.length}</strong><h2>You know my heart beautifully.</h2><p class="section-heading__copy">You answered every question. The official result is: very, very loved.</p><button class="button button--gold" data-game="quiz">Play again <span>↻</span></button><a class="button button--outline" href="#games" data-close="gameModal">Back to games <span>↓</span></a></div>`;
+      return;
+    }
+    const item = CONFIG.quiz[index];
+    mount.innerHTML = `<div class="quiz-progress">Question ${index + 1} / ${CONFIG.quiz.length}</div><div class="quiz-question">${escapeHTML(item.q)}</div><div class="quiz-options">${item.a.map((answer, answerIndex) => `<button class="quiz-option" type="button" data-answer="${answerIndex}">${escapeHTML(answer)}</button>`).join('')}</div>`;
+    $$('[data-answer]', mount).forEach((button) => button.addEventListener('click', () => {
+      answered += 1;
+      if (item.correct === null || Number(button.dataset.answer) === item.correct) score += 1;
+      index += 1;
+      render();
+    }));
+  };
+  render();
+  return () => { index = CONFIG.quiz.length; answered = 0; score = 0; };
+}
+
+function startCatch(mount) {
+  const game = { status: 'idle', score: 0, time: 20, difficulty: 1, timer: null, spawner: null, frames: new Set(), hearts: new Set() };
+  const highScoreKey = 'rasmalai-catch-high-score';
+  const highScore = () => Number(localStorage.getItem(highScoreKey) || 0);
+  const render = () => {
+    mount.innerHTML = `<p class="eyebrow">Catch the falling hearts</p><h2>Catch a little love.</h2><div class="catch-score"><span>Score: <b id="catchScore">0</b></span><span>Time: <b id="catchTime">20</b></span><span>Best: <b id="catchHighScore">${highScore()}</b></span></div><div class="catch-stage" id="catchStage" tabindex="0" aria-label="Falling hearts game area"></div><div class="catch-controls"><button class="button button--gold" id="catchStart">Start / restart <span>↻</span></button><button class="button button--outline" id="catchPause" disabled>Pause <span>Ⅱ</span></button></div>`;
+    $('#catchStart', mount).addEventListener('click', start);
+    $('#catchPause', mount).addEventListener('click', togglePause);
+  };
+  const clearHearts = () => {
+    game.hearts.forEach((heart) => heart.remove());
+    game.hearts.clear();
+    game.frames.forEach((frame) => cancelAnimationFrame(frame));
+    game.frames.clear();
+  };
+  const cleanup = () => {
+    clearInterval(game.timer);
+    clearInterval(game.spawner);
+    game.timer = null;
+    game.spawner = null;
+    clearHearts();
+    game.status = 'idle';
+  };
+  const gameOver = () => {
+    cleanup();
+    const best = Math.max(game.score, highScore());
+    localStorage.setItem(highScoreKey, String(best));
+    mount.innerHTML = `<div class="game-result"><p class="eyebrow">Game over</p><strong>${game.score}</strong><h2>${game.score >= best ? 'A new little record.' : 'That was adorable.'}</h2><p class="section-heading__copy">Best score: ${best}. Ready for another round?</p><button class="button button--gold" data-game="catch">Play again <span>↻</span></button><a class="button button--outline" href="#games" data-close="gameModal">Back to games <span>↓</span></a></div>`;
+  };
+  const spawn = () => {
+    if (game.status !== 'running') return;
+    const stage = $('#catchStage', mount);
+    if (!stage) return;
+    const heart = document.createElement('button');
+    heart.type = 'button';
+    heart.className = 'catch-heart';
+    heart.textContent = ['♥', '♡', '✦'][Math.floor(Math.random() * 3)];
+    heart.setAttribute('aria-label', 'Catch heart');
+    heart.style.left = `${Math.random() * 90 + 2}%`;
+    heart.style.top = '-30px';
+    stage.appendChild(heart);
+    game.hearts.add(heart);
+    let y = -30;
+    const step = () => {
+      if (!heart.isConnected || game.status !== 'running') return;
+      y += 2.2 + game.difficulty * 0.35;
+      heart.style.top = `${y}px`;
+      if (y > stage.clientHeight + 20) {
+        heart.remove();
+        game.hearts.delete(heart);
+        return;
+      }
+      const frame = requestAnimationFrame(() => {
+        game.frames.delete(frame);
+        step();
+      });
+      game.frames.add(frame);
+    };
+    heart.addEventListener('click', () => {
+      if (game.status !== 'running') return;
+      game.score += 1;
+      $('#catchScore', mount).textContent = game.score;
+      heart.remove();
+      game.hearts.delete(heart);
+      toast('Caught! ♥');
+    }, { once: true });
+    step();
+  };
+  function start() {
+    cleanup();
+    game.status = 'running';
+    game.score = 0;
+    game.time = 20;
+    game.difficulty = 1;
+    render();
+    $('#catchPause', mount).disabled = false;
+    $('#catchScore', mount).textContent = '0';
+    $('#catchTime', mount).textContent = '20';
+    game.timer = setInterval(() => {
+      if (game.status !== 'running') return;
+      game.time -= 1;
+      game.difficulty = 1 + Math.floor((20 - game.time) / 5);
+      $('#catchTime', mount).textContent = game.time;
+      if (game.time <= 0) gameOver();
+    }, 1000);
+    game.spawner = setInterval(spawn, 520);
+  }
+  function togglePause() {
+    if (game.status === 'running') {
+      game.status = 'paused';
+      $('#catchPause', mount).innerHTML = 'Resume <span>▶</span>';
+      toast('Paused. Your hearts are waiting.');
+    } else if (game.status === 'paused') {
+      game.status = 'running';
+      $('#catchPause', mount).innerHTML = 'Pause <span>Ⅱ</span>';
+    }
+  }
+  render();
+  return cleanup;
+}
+
+function startFavouriteGirlGame(mount) {
+  const accepted = CONFIG.favouriteGirlAnswers.map(normalize);
+  mount.innerHTML = `<p class="eyebrow">A tiny challenge</p><h2>Who is my favourite girl?</h2><p class="secret-riddle">There are five correct answers. Type one of them to unlock the next room.</p><input class="secret-input" id="secretAnswer" aria-label="Your answer" placeholder="Type your answer…" autocomplete="off" /><br><br><button class="button button--gold" id="secretSubmit">Unlock <span>→</span></button><p class="game-feedback" id="secretFeedback" role="status"></p>`;
+  const input = $('#secretAnswer', mount);
+  const submit = () => {
+    const answer = normalize(input.value);
+    const feedback = $('#secretFeedback', mount);
+    if (accepted.includes(answer)) {
+      state.favouriteGirlComplete = true;
+      feedback.textContent = 'Correct. The hidden room is opening… ♥';
+      feedback.className = 'game-feedback success';
+      setTimeout(() => { closeModal('gameModal'); openSecret(); }, 450);
+    } else {
+      feedback.textContent = 'Close… but not quite. Try another answer.';
+      feedback.className = 'game-feedback playful';
+      input.focus();
+    }
+  };
+  $('#secretSubmit', mount).addEventListener('click', submit);
+  input.addEventListener('keydown', (event) => { if (event.key === 'Enter') submit(); });
+  return () => {};
+}
+
+function startNotes(mount) {
+  state.foundNotes = 0;
+  state.notesComplete = false;
+  mount.innerHTML = `<p class="eyebrow">A candlelit treasure hunt</p><h2>Find the six little notes.</h2><p>Every object has a clue. Tap a treasure to reveal the note inside.</p><div class="notes-scene" id="notesScene"></div><div class="notes-footer"><p class="universe-progress"><span id="noteProgress">0</span> / 6 found</p><button class="text-button" id="notesHint">Give me a hint <span>✦</span></button></div><p class="game-feedback" id="notesFeedback" role="status"></p>`;
+  const scene = $('#notesScene', mount);
+  const positions = [[10, 18], [70, 14], [43, 60], [81, 70], [21, 76], [53, 28]];
+  CONFIG.notes.forEach((note, index) => {
+    const element = document.createElement('button');
+    element.type = 'button';
+    element.className = 'hidden-note';
+    element.style.left = `${positions[index][0]}%`;
+    element.style.top = `${positions[index][1]}%`;
+    element.textContent = note.icon;
+    element.title = note.clue;
+    element.setAttribute('aria-label', note.clue);
+    element.addEventListener('click', () => {
+      if (element.classList.contains('found')) return;
+      element.classList.add('found');
+      element.setAttribute('aria-label', `Found note: ${note.message}`);
+      state.foundNotes += 1;
+      $('#noteProgress', mount).textContent = state.foundNotes;
+      $('#notesFeedback', mount).textContent = note.message;
+      if (state.foundNotes === CONFIG.notes.length) {
+        state.notesComplete = true;
+        $('#notesFeedback', mount).textContent = 'Every note found. The final secret is ready when the stars are too. ♥';
+        updateSecretProgress();
+      }
+    });
+    scene.appendChild(element);
+  });
+  $('#notesHint', mount).addEventListener('click', () => {
+    const next = $$('.hidden-note:not(.found)', mount)[0];
+    if (!next) return;
+    next.classList.add('hinted');
+    toast(next.title);
+    setTimeout(() => next.classList.remove('hinted'), 1500);
+  });
+  return () => {};
+}
+
+function updateSecretProgress() {
+  const progress = $('#secretProgress');
+  const button = $('#finalLetterButton');
+  if (!progress || !button) return;
+  const complete = state.stars >= 5 && state.notesComplete;
+  progress.textContent = complete ? 'The hidden sequence is complete.' : `Stars ${state.stars}/5 · Love notes ${state.foundNotes}/6`;
+  button.hidden = !complete;
+}
+
+function openSecret() {
+  $('#secretTitle').textContent = CONFIG.secret.title;
+  $('#secretBody').textContent = CONFIG.secret.body;
+  updateSecretProgress();
+  $('#secretPanel').classList.add('open');
+  $('#secretPanel').setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function openFinalLetter() {
+  if (!(state.stars >= 5 && state.notesComplete)) {
+    toast('Find all five stars and six notes first. ♥');
+    return;
+  }
+  openLetter(CONFIG.finalLetter);
+}
+
+/* ===== Shared photo library: Supabase auth + database + storage + realtime ===== */
+const PH = { maxBytes: 15 * 1024 * 1024, maxEdge: 2800, types: ['image/jpeg', 'image/png', 'image/webp'] };
+const KEYS = ['hero-main', ...Array.from({ length: 12 }, (_, i) => `memory-vault-${String(i + 1).padStart(2, '0')}`)];
+const baseMem = CONFIG.memories.map((m) => ({ caption: m.caption, featured: m.featured }));
+const SLOT_MEM = CONFIG.memories.slice();
+const heroCap0 = $('.portrait-caption')?.innerHTML ?? null;
+let sb = null;
+const db = { photos: [], cats: [], places: {}, people: {}, user: null, admin: false, live: false, channel: null, error: '', recovery: false, me: '' };
+const pk = { key: null, tab: 'existing', q: '', cat: 'all', queue: [], busy: false };
+const ad = { tab: 'overview', q: '', cat: 'all', feat: false, edit: null };
+
+const slotKey = (slot) => (slot === 'hero' ? 'hero-main' : `memory-vault-${String(slot.split(':')[1]).padStart(2, '0')}`);
+const keyLabel = (k) => (k === 'hero-main' ? 'Hero portrait' : `Memory ${k.slice(-2)} · ${SLOT_MEM[Number(k.slice(-2)) - 1]?.title || ''}`);
+const photoUrl = (path) => sb.storage.from(CONFIG.media.bucket).getPublicUrl(path).data.publicUrl;
+const fmtDate = (d) => new Date(d).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+const catName = (id) => db.cats.find((c) => c.id === id)?.name || 'Uncategorised';
+const usage = (id) => Object.values(db.places).filter((x) => x.photo_id === id);
+const errText = (e) => (e && (e.message || e.error_description)) || 'Something went wrong.';
+const catOptions = (sel, all) => (all ? '<option value="all">All categories</option>' : '<option value="">Uncategorised</option>') + db.cats.map((c) => `<option value="${c.id}" ${c.id === sel ? 'selected' : ''}>${escapeHTML(c.name)}</option>`).join('');
+const open = (id) => $('#' + id)?.classList.contains('open');
+
+function applyPlacements(list, autoRows = []) {
+  const by = Object.fromEntries(list.map((x) => [x.placement_key, x]));
+  const hero = by['hero-main'];
+  const art = $('.portrait-art');
+  if (art) {
+    art.style.backgroundImage = hero ? `linear-gradient(145deg,rgba(42,11,23,.18),rgba(117,64,71,.35)),url("${photoUrl(hero.storage_path)}")` : '';
+    art.style.backgroundSize = hero ? 'cover' : '';
+    art.style.backgroundPosition = hero ? 'center' : '';
+  }
+  const cap = $('.portrait-caption');
+  if (cap && heroCap0 !== null) { if (hero) cap.textContent = hero.caption || hero.file_name; else cap.innerHTML = heroCap0; }
+  SLOT_MEM.forEach((m, i) => {
+    const x = by[KEYS[i + 1]];
+    m.image = x ? photoUrl(x.storage_path) : '';
+    m.caption = x ? (x.caption || '') : baseMem[i].caption;
+    m.featured = x ? x.is_featured : baseMem[i].featured;
+  });
+  const placed = new Set(list.filter((x) => x.placement_key.startsWith('memory-vault-')).map((x) => x.photo_id));
+  const autos = autoRows.filter((p) => !placed.has(p.id)).sort((a, b) => new Date(b.created_at) - new Date(a.created_at)).map((p) => ({ id: `a-${p.id}`, auto: true, art: 'rose', date: fmtDate(p.created_at), title: '', caption: p.caption || '', featured: p.is_featured, image: photoUrl(p.storage_path) }));
+  CONFIG.memories = [...SLOT_MEM.filter((m) => m.image), ...autos, ...SLOT_MEM.filter((m) => !m.image)];
+  renderGallery();
+}
+
+async function loadPublic() {
+  if (!sb || db.admin) return;
+  loadMusic();
+  const [pl, mem] = await Promise.all([sb.from('public_placements').select('*'), sb.from('public_memories').select('*')]);
+  if (!pl.error && pl.data) applyPlacements(pl.data, mem.data || []);
+}
+
+async function loadAdmin() {
+  if (!sb || !db.admin) return false;
+  const [p, c, pl, pr] = await Promise.all([
+    sb.from('photos').select('*').order('created_at', { ascending: false }),
+    sb.from('photo_categories').select('*').order('sort_order').order('name'),
+    sb.from('photo_placements').select('*'),
+    sb.from('profiles').select('id,display_name'),
+  ]);
+  const err = p.error || c.error || pl.error || pr.error;
+  if (err) { db.error = `Could not load the shared library: ${errText(err)}`; renderPicker(); return false; }
+  db.error = '';
+  db.photos = p.data; db.cats = c.data;
+  db.places = Object.fromEntries(pl.data.map((x) => [x.placement_key, x]));
+  db.people = Object.fromEntries(pr.data.map((x) => [x.id, x.display_name]));
+  applyPlacements(Object.values(db.places).map((pl2) => { const ph = db.photos.find((x) => x.id === pl2.photo_id); return ph && { photo_id: ph.id, placement_key: pl2.placement_key, storage_path: ph.storage_path, caption: ph.caption, file_name: ph.file_name, is_featured: ph.is_featured }; }).filter(Boolean), db.photos.filter((p) => p.in_memories));
+  if (open('mediaModal')) { if (pk.tab === 'existing' && $('#pickGrid')) renderPickGrid(); else if (!$('#pkFiles')) renderPicker(); }
+  if (open('adminModal') && !ad.edit) renderAdmin();
+  await loadMusic();
+  return true;
+}
+
+let reloadTimer = null;
+const queueReload = () => { clearTimeout(reloadTimer); reloadTimer = setTimeout(loadAdmin, 300); };
+
+function subscribe() {
+  if (db.channel) return;
+  db.channel = sb.channel('shared-library');
+  ['photos', 'photo_categories', 'photo_placements', 'site_settings'].forEach((table) => db.channel.on('postgres_changes', { event: '*', schema: 'public', table }, queueReload));
+  db.channel.subscribe((status) => { db.live = status === 'SUBSCRIBED'; if (open('mediaModal') && !$('#pkFiles')) renderPicker(); if (open('adminModal') && !ad.edit) renderAdmin(); });
+}
+
+function teardown() {
+  Object.assign(db, { user: null, admin: false, photos: [], cats: [], places: {}, people: {}, live: false, me: '' });
+  if (db.channel && sb) { sb.removeChannel(db.channel); db.channel = null; }
+  document.body.classList.remove('is-admin');
+  closeModal('adminModal');
+  renderPicker();
+  loadPublic();
+}
+
+async function onSession(event, session) {
+  if (event === 'PASSWORD_RECOVERY') { db.recovery = true; openMediaPicker(null); return; }
+  if (!session) { if (db.user || db.admin) teardown(); else renderPicker(); return; }
+  if (db.admin && db.user?.id === session.user.id) return;
+  const { data } = await sb.from('profiles').select('id,display_name,is_admin').eq('id', session.user.id).maybeSingle();
+  if (!data?.is_admin) { toast('This account is not authorized for the shared library.'); await sb.auth.signOut(); return; }
+  db.user = session.user; db.admin = true; db.me = data.display_name;
+  document.body.classList.add('is-admin');
+  await loadAdmin();
+  subscribe();
+  renderPicker();
+}
+
+async function initLibrary() {
+  if (!CONFIG.media.supabaseUrl || !CONFIG.media.supabaseAnonKey) return;
+  try {
+    const { createClient } = await import('https://esm.sh/@supabase/supabase-js@2.45.4');
+    sb = createClient(CONFIG.media.supabaseUrl, CONFIG.media.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+  } catch { db.error = 'The photo library could not be reached. The rest of the site works normally.'; return; }
+  if (CONFIG.media.openMode) { db.user = { id: null }; db.admin = true; db.me = 'Open mode'; document.body.classList.add('is-admin'); loadAdmin().then(subscribe); }
+  else { sb.auth.onAuthStateChange((event, session) => setTimeout(() => onSession(event, session), 0)); loadPublic(); }
+  const refetch = () => { if (document.hidden) return; db.admin ? loadAdmin() : loadPublic(); };
+  setInterval(() => { if (!db.admin || !db.live) refetch(); }, 30000);
+  document.addEventListener('visibilitychange', refetch);
+}
+
+/* ---------- uploads ---------- */
+const extOf = (file) => (file.name.split('.').pop() || '').toLowerCase();
+function typeOf(file) {
+  if (PH.types.includes(file.type)) return file.type;
+  return { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' }[extOf(file)] || '';
+}
+async function magicOk(file, type) {
+  const b = new Uint8Array(await file.slice(0, 12).arrayBuffer());
+  const s = (i, n) => String.fromCharCode(...b.slice(i, i + n));
+  if (type === 'image/jpeg') return b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff;
+  if (type === 'image/png') return b[0] === 0x89 && s(1, 3) === 'PNG';
+  return s(0, 4) === 'RIFF' && s(8, 4) === 'WEBP';
+}
+async function prepare(file) {
+  const type = typeOf(file);
+  if (!type) throw new Error('Only JPG, PNG or WebP photos are allowed.');
+  if (file.size > PH.maxBytes) throw new Error('This photo is larger than 15 MB.');
+  if (!(await magicOk(file, type))) throw new Error('This file is not a real JPG, PNG or WebP image.');
+  try {
+    const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
+    const scale = Math.min(1, PH.maxEdge / Math.max(bmp.width, bmp.height));
+    if (scale === 1) { bmp.close?.(); return { blob: file, type }; }
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(bmp.width * scale); canvas.height = Math.round(bmp.height * scale);
+    canvas.getContext('2d').drawImage(bmp, 0, 0, canvas.width, canvas.height);
+    bmp.close?.();
+    const blob = await new Promise((res) => canvas.toBlob(res, type, 0.92));
+    return blob && blob.size < file.size ? { blob, type } : { blob: file, type };
+  } catch { return { blob: file, type }; }
+}
+async function sha256(blob) {
+  const digest = await crypto.subtle.digest('SHA-256', await blob.arrayBuffer());
+  return [...new Uint8Array(digest)].map((x) => x.toString(16).padStart(2, '0')).join('');
+}
+async function xhrUpload(path, blob, type, onProgress, bucket = CONFIG.media.bucket) {
+  const { data } = await sb.auth.getSession();
+  const token = data.session?.access_token || '';
+  if (!token && !CONFIG.media.openMode) throw new Error('Your session expired. Please sign in again.');
+  await new Promise((resolve, reject) => {
+    const x = new XMLHttpRequest();
+    x.open('POST', `${CONFIG.media.supabaseUrl.replace(/\/$/, '')}/storage/v1/object/${bucket}/${path}`);
+    x.setRequestHeader('apikey', CONFIG.media.supabaseAnonKey);
+    if (token) x.setRequestHeader('Authorization', `Bearer ${token}`);
+    x.setRequestHeader('Content-Type', type);
+    x.setRequestHeader('x-upsert', 'false');
+    x.setRequestHeader('cache-control', 'max-age=31536000');
+    x.upload.onprogress = (e) => e.lengthComputable && onProgress(Math.round((e.loaded / e.total) * 100));
+    x.onload = () => (x.status >= 200 && x.status < 300 ? resolve() : reject(new Error(`Upload was refused (${x.status}): ${(x.responseText || '').slice(0, 160)}`)));
+    x.onerror = () => reject(new Error('Network interrupted. Check your connection and retry.'));
+    x.ontimeout = () => reject(new Error('The upload timed out. Retry.'));
+    x.timeout = 180000;
+    x.send(blob);
+  });
+}
+async function uploadItem(it) {
+  it.status = 'uploading'; it.progress = 0; it.error = ''; renderQueue();
+  let path = '';
+  try {
+    const { blob, type } = await prepare(it.file);
+    const hash = await sha256(blob);
+    const dup = db.photos.find((p) => p.content_hash === hash);
+    if (dup) { it.photo = dup; it.status = 'done'; it.note = 'Already in the library, reused.'; return; }
+    path = `${db.user.id || 'open'}/${crypto.randomUUID()}.${type === 'image/jpeg' ? 'jpg' : type.split('/')[1]}`;
+    await xhrUpload(path, blob, type, (n) => { it.progress = n; renderQueue(); });
+    const { data, error } = await sb.from('photos').insert({ storage_path: path, file_name: it.file.name.replace(/\.[^.]+$/, '').slice(0, 160) || 'Untitled', caption: it.caption.slice(0, 300), category_id: it.cat || null, in_memories: it.mem !== false, uploaded_by: db.user.id ?? null, content_hash: hash, mime_type: type, size_bytes: blob.size }).select().single();
+    if (error) { await sb.storage.from(CONFIG.media.bucket).remove([path]); throw error; }
+    it.photo = data; it.status = 'done'; it.note = '';
+  } catch (e) { it.status = 'error'; it.error = errText(e); }
+}
+function addFiles(files) {
+  for (const file of files) {
+    if (pk.queue.some((q) => q.file.name === file.name && q.file.size === file.size && q.file.lastModified === file.lastModified)) continue;
+    const bad = !typeOf(file) ? 'Only JPG, PNG or WebP photos are allowed.' : file.size > PH.maxBytes ? 'This photo is larger than 15 MB.' : '';
+    pk.queue.push({ file, caption: '', cat: '', mem: true, place: pk.key && !pk.queue.some((q) => q.place === pk.key) ? pk.key : '', status: bad ? 'rejected' : 'ready', progress: 0, error: bad, preview: bad ? '' : URL.createObjectURL(file) });
+  }
+  renderQueue();
+}
+async function runQueue() {
+  if (pk.busy) return;
+  pk.busy = true;
+  const todo = pk.queue.filter((q) => q.status === 'ready' || q.status === 'error');
+  const spots = todo.filter((q) => q.place).map((q) => q.place);
+  if (new Set(spots).size !== spots.length) { toast('Two photos are set for the same section. Give each photo its own section.'); pk.busy = false; return; }
+  for (const it of todo) await uploadItem(it);
+  pk.busy = false;
+  const done = pk.queue.filter((q) => q.status === 'done' && q.photo);
+  const failed = pk.queue.filter((q) => q.status === 'error').length;
+  renderQueue();
+  await loadAdmin();
+  if (done.length) toast(`${done.length} photo${done.length === 1 ? '' : 's'} added to the shared library. ♥`);
+  if (failed) toast(`${failed} upload${failed === 1 ? '' : 's'} failed. Use Retry on the highlighted photo.`);
+  let placed = 0;
+  for (const it of pk.queue) if (it.status === 'done' && it.photo && it.place && !it.placed) { if (await assign(it.place, it.photo.id)) { it.placed = true; placed += 1; } }
+  if (placed && !failed) { closeModal('mediaModal'); pk.queue.forEach((q) => q.preview && URL.revokeObjectURL(q.preview)); pk.queue = []; } else renderQueue();
+}
+
+/* ---------- placements and edits ---------- */
+async function assign(key, photoId) {
+  const { error } = await sb.from('photo_placements').upsert({ placement_key: key, photo_id: photoId, section_name: key === 'hero-main' ? 'hero' : 'memories', updated_by: db.user.id ?? null, updated_at: new Date().toISOString() }, { onConflict: 'placement_key' });
+  if (error) { toast(`Could not place the photo: ${errText(error)}`); return false; }
+  await loadAdmin();
+  toast(`Photo placed in ${keyLabel(key)}. ♥`);
+  return true;
+}
+async function unplace(key) {
+  const { error } = await sb.from('photo_placements').delete().eq('placement_key', key);
+  if (error) { toast(`Could not remove it: ${errText(error)}`); return false; }
+  await loadAdmin();
+  toast('Removed from that section. The photo is still in the library.');
+  return true;
+}
+async function deletePhoto(p) {
+  const used = usage(p.id);
+  const msg = used.length ? `"${p.file_name}" is still used in:\n• ${used.map((u) => keyLabel(u.placement_key)).join('\n• ')}\n\nDeleting it empties those spots too. Delete anyway?` : `Delete "${p.file_name}" permanently?`;
+  if (!window.confirm(msg)) return;
+  const { error } = await sb.from('photos').delete().eq('id', p.id);
+  if (error) { toast(`Could not delete: ${errText(error)}`); return; }
+  const rm = await sb.storage.from(CONFIG.media.bucket).remove([p.storage_path]);
+  if (rm.error) toast('The record was deleted but the stored file could not be removed.');
+  ad.edit = null;
+  await loadAdmin();
+  renderAdmin();
+}
+
+/* ---------- site music ---------- */
+const MUSIC_BUCKET = 'rasmalai-music';
+const baseAudio = CONFIG.site.audio || '';
+async function loadMusic() {
+  if (!sb) return;
+  const { data, error } = await sb.from('site_settings').select('key,value').in('key', ['music_url', 'music_title', 'music_path']);
+  if (error || !data) return;
+  const m = Object.fromEntries(data.map((x) => [x.key, x.value]));
+  db.music = { url: m.music_url || '', title: m.music_title || '', path: m.music_path || '' };
+  const next = db.music.url || baseAudio;
+  if ((CONFIG.site.audio || '') !== next) { CONFIG.site.audio = next; if (state.audio) { state.audio.pause(); state.audio = null; } }
+  if (open('adminModal') && ad.tab === 'music' && !ad.busy) renderAdmin();
+}
+async function uploadMusic(file, title) {
+  const ext = extOf(file);
+  const say = (t) => { const e = $('#musicStatus'); if (e) e.textContent = t; };
+  const type = file.type && file.type.startsWith('audio/') ? file.type : ({ mp3: 'audio/mpeg', m4a: 'audio/mp4', wav: 'audio/wav', ogg: 'audio/ogg', aac: 'audio/aac' }[ext] || '');
+  if (!type) { toast('Please choose an audio file (MP3, M4A, WAV or OGG).'); return; }
+  if (file.size > 30 * 1024 * 1024) { toast('That song is larger than 30 MB.'); return; }
+  ad.busy = true;
+  try {
+    const path = `music/${crypto.randomUUID()}.${ext || 'mp3'}`;
+    say('Uploading 0%…');
+    await xhrUpload(path, file, type, (n) => { const b = $('#musicBar'); if (b) b.style.width = `${n}%`; say(`Uploading ${n}%…`); }, MUSIC_BUCKET);
+    const url = sb.storage.from(MUSIC_BUCKET).getPublicUrl(path).data.publicUrl;
+    const old = db.music?.path;
+    const name = (title || '').trim().slice(0, 80) || file.name.replace(/\.[^.]+$/, '').slice(0, 80);
+    const { error } = await sb.from('site_settings').upsert([{ key: 'music_url', value: url }, { key: 'music_title', value: name }, { key: 'music_path', value: path }].map((r) => ({ ...r, updated_at: new Date().toISOString() })), { onConflict: 'key' });
+    if (error) { await sb.storage.from(MUSIC_BUCKET).remove([path]); throw error; }
+    if (old) sb.storage.from(MUSIC_BUCKET).remove([old]);
+    toast('Music changed. ♫');
+  } catch (e) { toast(`Music upload failed: ${errText(e)}`); }
+  ad.busy = false;
+  await loadMusic();
+  renderAdmin();
+}
+async function removeMusic() {
+  if (!window.confirm('Remove the music from the website?')) return;
+  const { error } = await sb.from('site_settings').delete().in('key', ['music_url', 'music_title', 'music_path']);
+  if (error) { toast(`Could not remove it: ${errText(error)}`); return; }
+  if (db.music?.path) sb.storage.from(MUSIC_BUCKET).remove([db.music.path]);
+  await loadMusic();
+  renderAdmin();
+  toast('Music removed.');
+}
+
+/* ---------- picker UI ---------- */
+function loginMarkup() {
+  if (db.recovery) return '<form class="media-auth-fields" data-form="newpw"><input name="password" type="password" minlength="10" autocomplete="new-password" placeholder="New password (10+ characters)" aria-label="New password" required><button class="button button--gold" type="submit">Save password</button></form>';
+  return '<form class="media-auth-fields" data-form="login"><input name="email" type="email" autocomplete="username" placeholder="Authorized email" aria-label="Email" required><input name="password" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" required><button class="button button--gold" type="submit">Sign in</button><button class="text-button" type="button" data-act="forgot">Forgot password?</button></form>';
+}
+function statusText() {
+  if (!sb) return db.error || 'The shared library is not connected yet.';
+  if (!db.admin) return db.error || 'Sign in with one of the two authorized accounts to manage photos.';
+  return db.error || `${CONFIG.media.openMode ? 'Open mode (no login)' : 'Signed in as ' + db.me} · ${db.photos.length} photo${db.photos.length === 1 ? '' : 's'} · ${db.live ? 'Live sync on' : 'Live sync off, refreshing every 30 seconds'}`;
+}
+function renderPicker() {
+  const body = $('#mediaBody');
+  if (!body) return;
+  $('#mediaTitle').textContent = pk.key ? `Choose a photo for ${keyLabel(pk.key)}.` : pk.tab === 'upload' ? 'Add photos.' : 'Photo library.';
+  $('#mediaStatus').textContent = statusText();
+  if (!sb || !db.admin) { body.innerHTML = sb ? loginMarkup() : ''; return; }
+  const up = pk.tab === 'upload';
+  body.innerHTML = `<div class="media-tabs"><button class="filter-button ${up ? '' : 'active'}" data-act="ptab" data-tab="existing">Choose existing</button><button class="filter-button ${up ? 'active' : ''}" data-act="ptab" data-tab="upload">Upload new</button></div>
+  <div ${up ? 'hidden' : ''}><div class="media-controls"><input id="pkSearch" type="search" placeholder="Search photos…" aria-label="Search photos" value="${escapeHTML(pk.q)}"><select id="pkCat" aria-label="Filter by category">${catOptions(pk.cat, true).replace(`value="${pk.cat}"`, `value="${pk.cat}" selected`)}</select></div><div class="media-grid" id="pickGrid"></div></div>
+  <div ${up ? '' : 'hidden'}><label class="button button--outline media-upload-label pick-big">＋ Choose photos from your gallery<input id="pkFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden></label><p class="media-footnote">On your phone this opens your photo gallery; you can pick several. Then choose the section for each photo and tap Add. JPG, PNG or WebP, up to 15 MB each.</p><div id="queue"></div></div>
+  <div class="media-item__actions media-foot">${pk.key && db.places[pk.key] ? '<button class="button button--outline button--small" data-act="unplaceHere">Remove from this spot</button>' : ''}<button class="text-button" data-act="openAdmin">Open dashboard ✦</button>${CONFIG.media.openMode ? '' : '<button class="text-button" data-act="signout">Sign out</button>'}</div>`;
+  renderPickGrid(); renderQueue();
+}
+function renderPickGrid() {
+  const grid = $('#pickGrid');
+  if (!grid) return;
+  const q = normalize(pk.q);
+  const list = db.photos.filter((p) => (!q || normalize(`${p.file_name} ${p.caption} ${p.description}`).includes(q)) && (pk.cat === 'all' || p.category_id === pk.cat));
+  grid.innerHTML = list.length ? list.map((p) => `<button class="media-item ${pk.key && db.places[pk.key]?.photo_id === p.id ? 'is-current' : ''}" type="button" data-act="pick" data-id="${p.id}"><img src="${escapeHTML(photoUrl(p.storage_path))}" alt="${escapeHTML(p.caption || p.file_name)}" loading="lazy"><strong>${escapeHTML(p.file_name)}</strong><span>${escapeHTML(catName(p.category_id))}${p.is_featured ? ' · ★' : ''}</span></button>`).join('') : '<p class="media-empty">No photos match this view yet. Try Upload new.</p>';
+}
+function renderQueue() {
+  const el = $('#queue');
+  if (!el) return;
+  const ready = pk.queue.filter((q) => q.status === 'ready' || q.status === 'error').length;
+  el.innerHTML = pk.queue.map((q, i) => `<div class="q-row ${q.status}"><img src="${escapeHTML(q.preview)}" alt=""><div class="q-main"><strong>${escapeHTML(q.file.name)}</strong>${q.status === 'ready' || q.status === 'error' ? `<input data-q="caption" data-i="${i}" maxlength="300" placeholder="Caption (optional)" value="${escapeHTML(q.caption)}"><select data-q="cat" data-i="${i}" aria-label="Category">${catOptions(q.cat, false)}</select><select data-q="place" data-i="${i}" aria-label="Show in section"><option value="">Library only (no section)</option>${KEYS.map((k) => `<option value="${k}" ${q.place === k ? 'selected' : ''}>Show in: ${escapeHTML(keyLabel(k))}${db.places[k] ? ' (replaces current)' : ''}</option>`).join('')}</select><label class="media-check"><input type="checkbox" data-q="mem" data-i="${i}" ${q.mem ? 'checked' : ''}> Show in Memories</label>` : ''}<div class="bar"><i style="width:${q.status === 'done' ? 100 : q.progress}%"></i></div><small>${q.status === 'uploading' ? `Uploading ${q.progress}%` : q.status === 'done' ? (q.note || 'Uploaded ✓') : q.status === 'ready' ? 'Ready to upload' : escapeHTML(q.error)}</small></div><div class="q-actions">${q.status === 'error' ? `<button class="button button--small" data-act="qretry" data-i="${i}">Retry</button>` : ''}${q.status !== 'uploading' ? `<button class="text-button" data-act="qrm" data-i="${i}">Remove</button>` : ''}</div></div>`).join('') + (ready ? `<div class="media-item__actions"><button class="button button--gold" data-act="qgo" ${pk.busy ? 'disabled' : ''}>Add ${ready} photo${ready === 1 ? '' : 's'}</button></div>` : '');
+}
+function openMediaPicker(slot = null, tab = 'existing') {
+  pk.key = slot ? slotKey(slot) : null; pk.tab = tab; pk.q = ''; pk.cat = 'all';
+  openModal('mediaModal');
+  renderPicker();
+  if (db.admin) loadAdmin();
+}
+
+/* ---------- dashboard UI ---------- */
+function renderAdmin() {
+  const el = $('#adminBody');
+  if (!el) return;
+  const used = new Set(Object.values(db.places).map((p) => p.photo_id));
+  const feat = db.photos.filter((p) => p.is_featured);
+  const thumb = (p) => `<img src="${escapeHTML(photoUrl(p.storage_path))}" alt="" loading="lazy">`;
+  const tabs = ['overview', 'library', 'categories', 'music'].map((t) => `<button class="filter-button ${ad.tab === t ? 'active' : ''}" data-act="atab" data-tab="${t}">${t[0].toUpperCase() + t.slice(1)}</button>`).join('');
+  let main = '';
+  if (ad.tab === 'overview') {
+    main = `<div class="stat-grid"><div><b>${db.photos.length}</b><span>Photos</span></div><div><b>${db.cats.length}</b><span>Categories</span></div><div><b>${feat.length}</b><span>Featured</span></div><div><b>${used.size}</b><span>Used on site</span></div></div>
+    <div class="media-item__actions"><button class="button button--gold" data-act="quickUpload">＋ Add photos</button></div>
+    <h3>Featured photos</h3>${feat.length ? `<div class="thumb-row">${feat.slice(0, 10).map((p) => `<button data-act="edit" data-id="${p.id}" aria-label="${escapeHTML(p.file_name)}">${thumb(p)}</button>`).join('')}</div>` : '<p class="media-footnote">No featured photos yet.</p>'}
+    <h3>Recent uploads</h3><div class="rows">${db.photos.slice(0, 8).map((p) => `<button class="row" data-act="edit" data-id="${p.id}">${thumb(p)}<span><strong>${escapeHTML(p.file_name)}</strong><small>${fmtDate(p.created_at)} · ${escapeHTML(db.people[p.uploaded_by] || 'Unknown')} · ${escapeHTML(catName(p.category_id))}</small></span></button>`).join('') || '<p class="media-footnote">Nothing uploaded yet.</p>'}</div>
+    <h3>On the website</h3><div class="rows">${KEYS.map((k) => { const pl = db.places[k]; const p = pl && db.photos.find((x) => x.id === pl.photo_id); return `<div class="row">${p ? thumb(p) : '<i class="empty-thumb"></i>'}<span><strong>${escapeHTML(keyLabel(k))}</strong><small>${p ? escapeHTML(p.file_name) : 'Empty'}</small></span>${p ? `<button class="text-button" data-act="unplace" data-key="${k}">Remove</button>` : ''}</div>`; }).join('')}</div>`;
+  } else if (ad.tab === 'library' && ad.edit) {
+    const p = db.photos.find((x) => x.id === ad.edit);
+    if (!p) { ad.edit = null; return renderAdmin(); }
+    const u = usage(p.id);
+    main = `<button class="text-button" data-act="back">← Back to library</button><div class="ed"><img src="${escapeHTML(photoUrl(p.storage_path))}" alt="${escapeHTML(p.file_name)}"><form class="media-item__form" data-form="photo" data-id="${p.id}"><label>Name<input name="file_name" maxlength="160" required value="${escapeHTML(p.file_name)}"></label><label>Caption (optional, leave blank for none)<input name="caption" maxlength="300" value="${escapeHTML(p.caption)}"></label><label>Description<textarea name="description" rows="3" maxlength="1000">${escapeHTML(p.description)}</textarea></label><label>Category<select name="category_id">${catOptions(p.category_id, false)}</select></label><label class="media-check"><input name="is_featured" type="checkbox" ${p.is_featured ? 'checked' : ''}> Featured</label><label class="media-check"><input name="in_memories" type="checkbox" ${p.in_memories ? 'checked' : ''}> Show in Memories</label><small class="media-footnote">Uploaded ${fmtDate(p.created_at)} by ${escapeHTML(db.people[p.uploaded_by] || 'Unknown')}</small><div class="media-item__actions"><button class="button button--small" type="submit">Save details</button><button class="text-button" type="button" data-act="del" data-id="${p.id}">Delete photo</button></div></form></div>
+    <h3>Used on the website</h3><div class="rows">${u.map((x) => `<div class="row"><span><strong>${escapeHTML(keyLabel(x.placement_key))}</strong></span><button class="text-button" data-act="unplace" data-key="${x.placement_key}">Remove here</button></div>`).join('') || '<p class="media-footnote">Not used anywhere yet.</p>'}</div>
+    <form class="media-auth-fields" data-form="place" data-id="${p.id}"><select name="key" aria-label="Section">${KEYS.map((k) => `<option value="${k}">${escapeHTML(keyLabel(k))}${db.places[k] ? ' (in use)' : ''}</option>`).join('')}</select><button class="button button--outline" type="submit">Use in this section</button></form>`;
+  } else if (ad.tab === 'library') {
+    const q = normalize(ad.q);
+    const list = db.photos.filter((p) => (!q || normalize(`${p.file_name} ${p.caption} ${p.description}`).includes(q)) && (ad.cat === 'all' || p.category_id === ad.cat) && (!ad.feat || p.is_featured));
+    main = `<div class="media-controls"><input id="adSearch" type="search" placeholder="Search photos…" value="${escapeHTML(ad.q)}" aria-label="Search"><select id="adCat" aria-label="Category">${catOptions(ad.cat, true).replace(`value="${ad.cat}"`, `value="${ad.cat}" selected`)}</select><label class="media-check"><input id="adFeat" type="checkbox" ${ad.feat ? 'checked' : ''}> Featured</label><button class="button button--outline media-upload-label" data-act="quickUpload">＋ Add photos</button></div><div class="media-grid">${list.map((p) => `<button class="media-item" data-act="edit" data-id="${p.id}">${thumb(p)}<strong>${escapeHTML(p.file_name)}</strong><span>${escapeHTML(catName(p.category_id))}${p.is_featured ? ' · ★' : ''} · ${fmtDate(p.created_at)}</span></button>`).join('') || '<p class="media-empty">No photos match.</p>'}</div>`;
+  } else if (ad.tab === 'music') {
+    const m = db.music || {};
+    main = `<p class="media-footnote">The ♫ button on the website plays this song.</p>${m.url ? `<div class="row"><span><strong>${escapeHTML(m.title || 'Current song')}</strong><small>Playing on the website now</small></span></div><audio controls preload="none" src="${escapeHTML(m.url)}" style="width:100%;margin:10px 0"></audio>` : '<p class="media-footnote">No song has been added yet.</p>'}<div class="media-item__form"><label>Song name (optional)<input id="musicTitle" maxlength="80" placeholder="Our song"></label></div><label class="button button--outline media-upload-label pick-big">♫ Choose a song from your phone<input id="musicFile" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg" hidden></label><small id="musicStatus" class="media-footnote">MP3, M4A, WAV or OGG, up to 30 MB. Choosing a song replaces the current one.</small><div class="bar"><i id="musicBar" style="width:0%"></i></div>${m.url ? '<div class="media-item__actions"><button class="text-button" data-act="musicDel">Remove music</button></div>' : ''}`;
+  } else {
+    main = `<div class="rows">${db.cats.map((c) => `<form class="media-auth-fields" data-form="cat" data-id="${c.id}"><input name="name" maxlength="60" required value="${escapeHTML(c.name)}" aria-label="Category name"><button class="button button--small" type="submit">Save</button><button class="text-button" type="button" data-act="catdel" data-id="${c.id}">Delete</button></form>`).join('')}</div><form class="media-auth-fields" data-form="catnew"><input name="name" maxlength="60" required placeholder="New category" aria-label="New category"><button class="button button--gold" type="submit">Add category</button></form>`;
+  }
+  el.innerHTML = `<p class="eyebrow">Admin dashboard</p><h2>Our photo library.</h2><p class="media-status">${escapeHTML(statusText())}</p><div class="media-tabs">${tabs}<button class="text-button" data-act="refresh">↻ Refresh</button>${CONFIG.media.openMode ? '' : '<button class="text-button" data-act="signout">Sign out</button>'}</div>${main}`;
+}
+function openAdmin() {
+  if (!db.admin) { openMediaPicker(null); return; }
+  ad.tab = 'overview'; ad.edit = null;
+  openModal('adminModal'); renderAdmin(); loadAdmin();
+}
+
+/* ---------- event wiring ---------- */
+const guard = (fn) => (...a) => Promise.resolve(fn(...a)).catch((e) => toast(errText(e)));
+const ACT = {
+  ptab: (a) => { pk.tab = a.dataset.tab; renderPicker(); },
+  atab: (a) => { ad.tab = a.dataset.tab; ad.edit = null; renderAdmin(); },
+  pick: async (a) => { if (!pk.key) { toast('Choose a spot on the website first, or use the dashboard.'); return; } if (await assign(pk.key, a.dataset.id)) closeModal('mediaModal'); },
+  unplaceHere: async () => { if (await unplace(pk.key)) closeModal('mediaModal'); },
+  unplace: (a) => unplace(a.dataset.key).then(() => { if (open('adminModal')) renderAdmin(); }),
+  edit: (a) => { ad.tab = 'library'; ad.edit = a.dataset.id; renderAdmin(); },
+  back: () => { ad.edit = null; renderAdmin(); },
+  del: (a) => deletePhoto(db.photos.find((p) => p.id === a.dataset.id)),
+  catdel: async (a) => {
+    const n = db.photos.filter((p) => p.category_id === a.dataset.id).length;
+    if (!window.confirm(n ? `${n} photo(s) use this category and will become Uncategorised. Delete it?` : 'Delete this category?')) return;
+    const { error } = await sb.from('photo_categories').delete().eq('id', a.dataset.id);
+    if (error) toast(errText(error)); else await loadAdmin();
+  },
+  musicDel: () => removeMusic(),
+  quickUpload: () => { closeModal('adminModal'); openMediaPicker(null, 'upload'); },
+  openAdmin: () => { closeModal('mediaModal'); openAdmin(); },
+  refresh: () => loadAdmin().then((ok) => ok && toast('Library refreshed.')),
+  signout: () => sb.auth.signOut().then(() => { closeModal('mediaModal'); closeModal('adminModal'); toast('Signed out.'); }),
+  qgo: () => runQueue(),
+  qretry: (a) => { const it = pk.queue[Number(a.dataset.i)]; if (it) { it.status = 'ready'; runQueue(); } },
+  qrm: (a) => { const [it] = pk.queue.splice(Number(a.dataset.i), 1); if (it?.preview) URL.revokeObjectURL(it.preview); renderQueue(); },
+  forgot: async () => {
+    const email = $('#mediaBody input[name=email]')?.value.trim();
+    if (!email) { toast('Type your email first, then tap Forgot password.'); return; }
+    const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.href.split('#')[0] });
+    toast(error ? errText(error) : 'If that account exists, a reset link is on its way.');
+  },
+};
+const FORM = {
+  login: async (f) => {
+    const v = new FormData(f);
+    const { error } = await sb.auth.signInWithPassword({ email: String(v.get('email')).trim(), password: String(v.get('password')) });
+    if (error) toast('Sign in failed. Check the email and password.');
+  },
+  newpw: async (f) => {
+    const { error } = await sb.auth.updateUser({ password: String(new FormData(f).get('password')) });
+    if (error) { toast(errText(error)); return; }
+    db.recovery = false; toast('Password updated. ♥'); renderPicker();
+  },
+  photo: async (f) => {
+    const v = new FormData(f);
+    const name = String(v.get('file_name')).trim();
+    if (!name) { toast('A photo needs a name.'); return; }
+    const { error } = await sb.from('photos').update({ file_name: name.slice(0, 160), caption: String(v.get('caption')).trim().slice(0, 300), description: String(v.get('description')).trim().slice(0, 1000), category_id: v.get('category_id') || null, is_featured: v.get('is_featured') === 'on', in_memories: v.get('in_memories') === 'on' }).eq('id', f.dataset.id);
+    if (error) { toast(`Could not save: ${errText(error)}`); return; }
+    await loadAdmin(); toast('Photo details saved.'); renderAdmin();
+  },
+  place: async (f) => { if (await assign(String(new FormData(f).get('key')), f.dataset.id)) renderAdmin(); },
+  cat: async (f) => {
+    const { error } = await sb.from('photo_categories').update({ name: String(new FormData(f).get('name')).trim() }).eq('id', f.dataset.id);
+    if (error) toast(error.code === '23505' ? 'That category already exists.' : errText(error)); else { await loadAdmin(); toast('Category saved.'); }
+  },
+  catnew: async (f) => {
+    const { error } = await sb.from('photo_categories').insert({ name: String(new FormData(f).get('name')).trim(), sort_order: db.cats.length + 1 });
+    if (error) toast(error.code === '23505' ? 'That category already exists.' : errText(error)); else { f.reset(); await loadAdmin(); toast('Category added.'); }
+  },
+};
+function initMedia() {
+  document.addEventListener('click', (e) => { const a = e.target.closest('[data-act]'); if (a && ACT[a.dataset.act]) { e.preventDefault(); guard(ACT[a.dataset.act])(a); } });
+  document.addEventListener('submit', (e) => { const f = e.target.closest('form[data-form]'); if (f) { e.preventDefault(); if (sb && FORM[f.dataset.form]) guard(FORM[f.dataset.form])(f); } });
+  document.addEventListener('input', (e) => {
+    const t = e.target;
+    if (t.id === 'pkSearch') { pk.q = t.value; renderPickGrid(); }
+    if (t.id === 'adSearch') { ad.q = t.value; const pos = t.selectionStart; renderAdmin(); const n = $('#adSearch'); n?.focus(); n?.setSelectionRange(pos, pos); }
+    if (t.dataset?.q && pk.queue[Number(t.dataset.i)]) pk.queue[Number(t.dataset.i)][t.dataset.q] = t.type === 'checkbox' ? t.checked : t.value;
+  });
+  document.addEventListener('change', (e) => {
+    const t = e.target;
+    if (t.id === 'pkCat') { pk.cat = t.value; renderPickGrid(); }
+    if (t.id === 'adCat') { ad.cat = t.value; renderAdmin(); }
+    if (t.id === 'adFeat') { ad.feat = t.checked; renderAdmin(); }
+    if (t.id === 'musicFile') { const f = t.files[0]; const title = $('#musicTitle')?.value || ''; t.value = ''; if (f) uploadMusic(f, title); }
+    if (t.id === 'pkFiles') { addFiles([...t.files]); t.value = ''; }
+  });
+  $('#managePhotosButton')?.addEventListener('click', openAdmin);
+  $$('[data-admin-link]').forEach((link) => link.addEventListener('click', (e) => { e.preventDefault(); db.admin ? openAdmin() : openMediaPicker(null); }));
+  $('#adminEntry')?.addEventListener('click', () => (db.admin ? openAdmin() : openMediaPicker(null)));
+  if (location.hash === '#admin') openMediaPicker(null);
+  initLibrary();
+}
+
+function initEvents() {
+  $('#enterButton').addEventListener('click', () => {
+    $('#opening').style.display = 'none';
+    $('#siteShell').classList.add('visible');
+    $('#siteShell').setAttribute('aria-hidden', 'false');
+    window.scrollTo(0, 0);
+    toast('Welcome to your little universe, Rasmalai. ♥');
+  });
+  $('#themeToggle').addEventListener('click', () => { document.body.classList.toggle('light-theme'); localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });
+  $('#menuToggle').addEventListener('click', () => $('#mobileNav').classList.toggle('open'));
+  $$('.mobile-nav a').forEach((link) => link.addEventListener('click', () => $('#mobileNav').classList.remove('open')));
+  $$('.filter-button').forEach((button) => button.addEventListener('click', () => { $$('.filter-button').forEach((item) => item.classList.remove('active')); button.classList.add('active'); state.galleryFilter = button.dataset.filter; renderGallery(); }));
+  $('#galleryPrev').addEventListener('click', () => moveGallery(-1));
+  $('#galleryNext').addEventListener('click', () => moveGallery(1));
+  $('#slideshowButton').addEventListener('click', startSlideshow);
+  $('#moonButton').addEventListener('click', () => toast('The moon says: you are loved beyond measure. ☾'));
+  $('#moon').addEventListener('click', () => toast('The moon says: you are loved beyond measure. ☾'));
+  $('#proposalHeart').addEventListener('click', () => $('#proposalQuestion').classList.add('show'));
+  $$('.proposal-response').forEach((button) => button.addEventListener('click', () => toast(button.dataset.response)));
+  $('#secretHint').addEventListener('click', openSecret);
+  $('#secretClose').addEventListener('click', () => { $('#secretPanel').classList.remove('open'); $('#secretPanel').setAttribute('aria-hidden', 'true'); if (!$$('.modal.open').length) document.body.style.overflow = ''; });
+  $('#finalLetterButton').addEventListener('click', openFinalLetter);
+  $('#backTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  document.addEventListener('click', (event) => {
+    const close = event.target.closest('[data-close]');
+    if (close) { event.preventDefault(); closeModal(close.dataset.close); }
+    const game = event.target.closest('[data-game]');
+    if (game) { event.preventDefault(); showGame(game.dataset.game); }
+    const letter = event.target.closest('[data-letter]');
+    if (letter) openLetter(CONFIG.letters.find((item) => item.key === letter.dataset.letter));
+    const photoSlot = event.target.closest('[data-photo-slot]');
+    if (photoSlot) { event.preventDefault(); event.stopPropagation(); openMediaPicker(photoSlot.dataset.photoSlot); }
+    const memoryCard = event.target.closest('.memory-card');
+    if (memoryCard && !event.target.closest('[data-photo-slot]')) openLightbox(CONFIG.memories.findIndex((item) => String(item.id) === memoryCard.dataset.id));
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      stopSlideshow();
+      $$('.modal.open').forEach((modal) => closeModal(modal.id));
+      $('#secretPanel').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    if ($('#lightbox').classList.contains('open') && (event.key === 'ArrowRight' || event.key === 'ArrowLeft')) moveGallery(event.key === 'ArrowRight' ? 1 : -1);
+  });
+  window.addEventListener('scroll', () => $('.site-header').classList.toggle('scrolled', scrollY > 50), { passive: true });
+  window.addEventListener('mousemove', (event) => { const glow = $('#cursorGlow'); if (glow) { glow.style.left = `${event.clientX}px`; glow.style.top = `${event.clientY}px`; } }, { passive: true });
+  $('#musicToggle').addEventListener('click', async () => {
+    if (!CONFIG.site.audio) { toast('No music has been added yet. Add a song in Admin → Music.'); return; }
+    if (!state.audio) { state.audio = new Audio(CONFIG.site.audio); state.audio.loop = true; state.audio.addEventListener('ended', () => { state.audioReady = false; }); }
+    try { if (state.audio.paused) { await state.audio.play(); state.audioReady = true; toast('Music on. ♫'); } else { state.audio.pause(); toast('Music paused.'); } } catch { toast('The audio file could not be played.'); }
+  });
+}
+
+function initReveal() {
+  const observer = new IntersectionObserver((entries) => entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add('visible'); }), { threshold: 0.12 });
+  $$('.reveal').forEach((element) => observer.observe(element));
+}
+
+/* ---------- Pages (one section per page) + surprise ---------- */
+const PAGES = ['home', 'story', 'memories', 'letters', 'games', 'universe', 'ask'];
+const PAGE_NAMES = { story: 'Our story', memories: 'Memories', letters: 'Letters', games: 'Play', universe: 'Secret world', ask: 'One more thing ♥' };
+function setPage(name) {
+  document.body.dataset.route = name;
+  $$('[data-page]').forEach((el) => el.classList.toggle('page-off', el.dataset.page !== name));
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+function burstFlowers() {
+  const box = $('#surpriseFlowers');
+  if (!box) return;
+  box.innerHTML = '';
+  const set = ['🌸', '🌹', '🌷', '🌺', '🌼', '💐', '🪷', '💮'];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const add = (cls, vars, ch) => { const f = document.createElement('span'); f.className = cls; f.textContent = ch; Object.entries(vars).forEach(([k, v]) => f.style.setProperty(k, v)); box.appendChild(f); };
+  for (let i = 0; i < (reduce ? 26 : 90); i += 1) {
+    const a = Math.random() * Math.PI * 2; const d = 16 + Math.random() * 56;
+    add('flower', { '--dx': `${Math.cos(a) * d}vmax`, '--dy': `${Math.sin(a) * d}vmax`, '--r': `${Math.round(Math.random() * 720 - 360)}deg`, '--s': (0.8 + Math.random() * 1.7).toFixed(2), '--d': `${(Math.random() * 0.3).toFixed(2)}s` }, set[Math.floor(Math.random() * set.length)]);
+  }
+  for (let i = 0; i < 26; i += 1) add('petal', { '--x': `${Math.round(Math.random() * 100)}%`, '--s': (0.8 + Math.random() * 1.2).toFixed(2), '--t': `${(6 + Math.random() * 6).toFixed(1)}s`, '--d': `${(1.6 + Math.random() * 6).toFixed(1)}s`, '--r': `${Math.round(Math.random() * 540)}deg` }, ['🌸', '🌹', '💮'][i % 3]);
+  const c = $('.surprise__center');
+  if (c) { c.style.animation = 'none'; void c.offsetWidth; c.style.animation = ''; }
+}
+function showSurprise(on) {
+  const el = $('#surprisePage');
+  if (!el) return;
+  const was = el.classList.contains('open');
+  el.classList.toggle('open', on);
+  el.setAttribute('aria-hidden', on ? 'false' : 'true');
+  if (on && !was) { document.body.style.overflow = 'hidden'; burstFlowers(); }
+  if (!on && was) { document.body.style.overflow = ''; $('#surpriseFlowers').innerHTML = ''; }
+}
+function route() {
+  const name = location.hash.slice(1);
+  if (name === 'surprise') { showSurprise(true); return; }
+  showSurprise(false);
+  if (PAGES.includes(name)) setPage(name); else if (!document.body.dataset.route) setPage('home');
+}
+function initPages() {
+  PAGES.forEach((name, i) => {
+    const els = $$(`[data-page="${name}"]`); const last = els[els.length - 1];
+    if (!last) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'page-next'; wrap.dataset.page = name;
+    const back = i > 0 ? `<a class="button button--outline" href="#${PAGES[i - 1]}"><span>←</span> Back${i > 1 ? `: ${PAGE_NAMES[PAGES[i - 1]]}` : ' to start'}</a>` : '';
+    const next = i < PAGES.length - 1 ? `<a class="button button--light" href="#${PAGES[i + 1]}">Next: ${PAGE_NAMES[PAGES[i + 1]]} <span>→</span></a>` : '';
+    wrap.innerHTML = back + next;
+    last.after(wrap);
+  });
+  $('#secretBack')?.addEventListener('click', () => $('#secretClose').click());
+  $$('.proposal-response').forEach((b) => { if ((b.dataset.response || '').startsWith('Of course')) b.addEventListener('click', () => setTimeout(() => { location.hash = '#surprise'; }, 500)); });
+  $('#surpriseBack')?.addEventListener('click', () => { location.hash = '#ask'; });
+  $('#surpriseReplay')?.addEventListener('click', burstFlowers);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('#surprisePage')?.classList.contains('open')) location.hash = '#ask'; });
+  window.addEventListener('hashchange', route);
+  route();
+}
+
+function init() {
+  if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-theme');
+  initStars($('#openingStars'), 34);
+  initStars($('#universeSky'), 22, true);
+  renderTimeline();
+  renderGallery();
+  renderLetters();
+  updateCounters();
+  state.counterTimer = setInterval(updateCounters, 1000);
+  initEvents();
+  initReveal();
+  state.loaderTimer = setTimeout(() => $('#pageLoader').classList.add('hidden'), 650);
+}
+
+init();
+initMedia();
+initPages();
+
+  </script>
+</body>
+</html>
